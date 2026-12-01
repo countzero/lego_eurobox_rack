@@ -2,9 +2,9 @@
 
 ## Goal
 
-A rolling rack that holds 15 Euroboxes NextGen 2.0 Cycle 400 × 300
+A rolling rack that holds 18 Euroboxes NextGen 2.0 Cycle 400 × 300
 (ab-in-die-BOX) as LEGO drawers, the short side with the handle at the front:
-3 columns, one level of 220 mm boxes at the bottom and four levels of 120 mm
+3 columns, one level of 220 mm boxes at the bottom and five levels of 120 mm
 boxes with inserts above, one long bar front and back, on 4 castors, without
 panels, under a structural birch plywood top plate. It takes NextGen 2.0
 boxes 400 × 300 only (0022, the user's choice).
@@ -60,7 +60,7 @@ sorted by ID; the order of work follows from the status.
 | 0022 | [Switch to motedis](#0022-switch-to-motedis)                 | Done                 | [#28](https://github.com/countzero/lego_eurobox_rack/pull/28) |
 | 0023 | [Angle-bracket frame](#0023-angle-bracket-frame)             | Done                 | [#30](https://github.com/countzero/lego_eurobox_rack/pull/30) |
 | 0024 | [Real profiles and castors](#0024-real-profiles-and-castors) | Done                 | [#33](https://github.com/countzero/lego_eurobox_rack/pull/33) |
-| 0025 | [Sixth level](#0025-sixth-level)                             | In progress          |                                                               |
+| 0025 | [Sixth level](#0025-sixth-level)                             | Done                 | [#35](https://github.com/countzero/lego_eurobox_rack/pull/35) |
 
 0003, 0005, 0006, 0007, 0008 and 0009 write disjoint files and run in one wave
 once 0002 is *Done*, each in its own worktree. They agree through the contracts
@@ -806,6 +806,6 @@ inserts, and the ColorClips in pairs of levels, the user's choices of
   build` runs clean. The renders frame the taller rack. The pull request lists
   the `sources.md` rows to add on merge.
 
-**Open:** the article number of Set 1+2, read as EES43-05-100-04 by analogy
-with the 75 mm set (`UNVERIFIED`); the castors keep little reserve at the
-design load.
+**Open:** the castors keep little reserve at the design load. The article
+number of Set 1+2, EES43-05-100-04, was confirmed on aidB's page on
+2026-12-01.

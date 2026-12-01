@@ -11,7 +11,7 @@ reference link, defined at the end of its section.
 ## Boxes: aidB Eurobox NextGen 2.0 Cycle 400 × 300
 
 Sold by ab-in-die-BOX (aidB) in its private shop, made by Müller & Sohn. The
-rack holds 12 × C2G43-12 and 3 × C2G43-22, closed handles, anthracite, with the
+rack holds 15 × C2G43-12 and 3 × C2G43-22, closed handles, anthracite, with the
 short 300 mm side and its handle at the front. The closed-handle articles
 replace the open-handle [C2O43-12][aidb-o12] and [C2O43-22][aidb-o22] of the
 same mould; the body geometry below was read from their photos, and its
@@ -30,10 +30,11 @@ a 4 mm chamfer, panel set back 6).
 | Material                         | r-PP, 100 % PCR                                                                                                    | VERIFIED            | [aidB C120][aidb-c12]                                                      |
 | Load, stack load                 | 25 kg, 300 kg                                                                                                      | VERIFIED            | [aidB C120][aidb-c12]                                                      |
 | Floor, tolerance, temperature    | smooth; ± 5 mm; -10 to +60 °C                                                                                      | VERIFIED            | [aidB C120][aidb-c12]                                                      |
-| C2G43-12 price                   | 8.08 € each without rings; 7.53 € each in a carton of 16; 9.36 € with rings                                        | VERIFIED            | [aidB C120][aidb-c12]                                                      |
-| C2G43-22 price                   | 11.26 € each without rings; 10.49 € each in a carton of 8; 12.41 € with rings                                      | VERIFIED            | [aidB C220][aidb-c22]                                                      |
+| C2G43-12 price                   | 8.08 € each without rings; 7.53 € each in a carton of 16; 9.36 € with rings; unchanged 2026-12-01                  | VERIFIED            | [aidB C120][aidb-c12]                                                      |
+| C2G43-22 price                   | 11.26 € each without rings; 10.49 € each in a carton of 8; 12.41 € with rings; unchanged 2026-12-01                | VERIFIED            | [aidB C220][aidb-c22]                                                      |
 | Shipping                         | free in DE from 150 €                                                                                              | VERIFIED            | [aidB C120][aidb-c12]                                                      |
 | Cycle uses the NextGen 2.0 mould | stated by a retailer                                                                                               | SECONDARY           | kersten-sicherheitstechnik.de                                              |
+| NextGen 2.0 sizes (0025)         | 400 × 300 only at 120, 170, 220 and 320 mm high, Cycle and grey; nothing smaller than 400 × 300                    | VERIFIED 2026-12-01 | [aidB Cycle][aidb-cycle], Müller & Sohn's variant selectors                |
 | Drawing, RAL code, CAD           | none published by aidB or Müller & Sohn; searched, not found                                                       | UNVERIFIED          | roadmap 0004                                                               |
 | Inner floor, model of the 120    | 359 × 259 mm: Bito XL43121 floor 359 × 259 (top 368 × 268, 117 high); Utz RAKO 358 × 258                           | SECONDARY           | [Bito XL43121][bito-43121], [Utz 400x300x120][utz-43-12]                   |
 | Inner floor, model of the 220    | 354 × 254 mm: the 120 slope over 215, 365 - 6 × 215 / 115 = 354 (265 - 6 × 215 / 115 = 254)                        | DERIVED             | [Bito XL43121][bito-43121]                                                 |
@@ -67,6 +68,7 @@ a 4 mm chamfer, panel set back 6).
 [aidb-r200-img]: https://www.ab-in-die-box.de/media/catalog/product/cache/79731d4e47734d79fc5e92bea48c2a75/r/2/r200-00-01-set-1600x1600-shop_3179_1600x1600.jpg
 [aidb-c12-img14]: https://www.ab-in-die-box.de/media/catalog/product/c/2/c2o43-12-14-1600x1600-shop_3149_1600x1600.jpg
 [aidb-g12-img14]: https://www.ab-in-die-box.de/media/catalog/product/c/2/c2g43-12-14-1600x1600-shop_3154_1600x1600.jpg
+[aidb-cycle]: https://www.ab-in-die-box.de/b2cde/euroboxen/nextgen/nextgen-2-0-cycle.html
 [aidb-g22-img14]: https://www.ab-in-die-box.de/media/catalog/product/c/2/c2g43-22-14-1600x1600-shop_3152_1600x1600.jpg
 
 ## ColorClips
@@ -90,6 +92,8 @@ a 4 mm chamfer, panel set back 6).
 | Set 1/2 price                | 9.95 € (8.36 € net)                                                                                           | VERIFIED   | [aidB set 1/2][aidb-s43-2]                             |
 | Set 1/4 EES43-02-100-04      | 4 × 1813-100, each 133 × 182 × 100 mm                                                                         | VERIFIED   | [aidB set 1/4][aidb-s43-4]                             |
 | Set 1/4 price                | 12.49 € (10.50 € net)                                                                                         | VERIFIED   | [aidB set 1/4][aidb-s43-4]                             |
+| Set 1+2 EES43-05-100-04      | 1 × 3613-100 and 2 × 1813-100; outer 365 × 265 × 100 mm (0025)                                                | VERIFIED   | [aidB set 1+2][aidb-s43-12]                            |
+| Set 1+2 price                | 11.22 € (9.43 € net), read 2026-12-01                                                                         | VERIFIED   | [aidB set 1+2][aidb-s43-12]                            |
 | Single sizes                 | 3613-100, 1813-100 (3.25 €), 0906-100 (67 × 91 mm)                                                            | VERIFIED   | [aidB set 1/4][aidb-s43-4]                             |
 | Set outer, inner (both sets) | outer 366 × 266 × 100 mm, inner 355 × 255 × 97 mm, each ± 5 mm                                                | VERIFIED   | [aidB set 1/2][aidb-s43-2], [aidB set 1/4][aidb-s43-4] |
 | Set material                 | Kunststoff (PS), polystyrene                                                                                  | VERIFIED   | [aidB set 1/2][aidb-s43-2], [aidB set 1/4][aidb-s43-4] |
@@ -101,6 +105,7 @@ a 4 mm chamfer, panel set back 6).
 
 [aidb-s43-2]: https://www.ab-in-die-box.de/b2cde/einsatzkaesten-set-1-2-unterteilung-fuer-400x300x120.html
 [aidb-s43-4]: https://www.ab-in-die-box.de/b2cde/einsatzkaesten-set-1-4-unterteilung-fuer-400x300x120.html
+[aidb-s43-12]: https://www.ab-in-die-box.de/b2cde/einsatzkaesten-set-1-2-kaesten-fuer-400x300x120.html
 
 ## Materials in the model
 
@@ -277,6 +282,7 @@ as the shop's data does it, (piece price × quantity + 0.25 pick fee) × 1.111 �
 | Castor 06.07.02 shape (0024)                     | boss 23.5, ball race radius 21.7, fork back radius 21.5 in a 1.75 sheet, axle 6.1 with 11.6 heads, tread 25 wide with R7.2 shoulders                                                 | MEASURED 2026-10-29 | [motedis 06.07.02 CAD][mo-75b-cad]                |
 | Castor 06.07.02 finish (0024)                    | "Gehäuse aus Stahlblech, glanzverzinkt, blaupassiert", "Radkörper aus Polypropylen, Lauffläche aus Polyurethan"                                                                      | VERIFIED 2026-10-29 | [motedis 75][mo-75b]                              |
 | Metal base colours in the model (0024)           | aluminium 0.916, 0.923, 0.924; zinc 0.808, 0.844, 0.865 (linear)                                                                                                                     | SECONDARY           | [physically based][pbr]                           |
+| Prices read again (0025)                         | 30 × 30 9.87 €/m, angle 8.42 €/m, M5 hammer nuts 14.54 € and DIN 7991 M5x12 3.97 € per 100, castor 22.83 € per 4, shipping: unchanged; the angle's overstock price is gone           | VERIFIED 2026-12-01 | [motedis angle][mo-4040]                          |
 | Winkel 30 B-Typ Nut 8                            | 7.27 € per bag of 10, sold without screws                                                                                                                                            | VERIFIED            | [motedis Winkel][mo-winkel]                       |
 | Hammer nuts B-Typ Nut 8 M6 and M5                | 14.54 € per 100 each                                                                                                                                                                 | VERIFIED            | [motedis Hammermutter][mo-hm]                     |
 | DIN 7991 M5x12 and M6x16, ISO 7380 M6x12         | 8.8, zinc-plated; 3.97 €, 5.29 € and 5.29 € per 100                                                                                                                                  | VERIFIED            | [motedis DIN 7991][mo-7991]                       |
