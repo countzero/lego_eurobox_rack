@@ -2,9 +2,9 @@
 
 ## Goal
 
-A rolling rack that holds 15 Euroboxes NextGen 2.0 Cycle 400 × 300
+A rolling rack that holds 18 Euroboxes NextGen 2.0 Cycle 400 × 300
 (ab-in-die-BOX) as LEGO drawers, the short side with the handle at the front:
-3 columns, one level of 220 mm boxes at the bottom and four levels of 120 mm
+3 columns, one level of 220 mm boxes at the bottom and five levels of 120 mm
 boxes with inserts above, one long bar front and back, on 4 castors, without
 panels, under a structural birch plywood top plate. It takes NextGen 2.0
 boxes 400 × 300 only (0022, the user's choice).
@@ -60,6 +60,7 @@ sorted by ID; the order of work follows from the status.
 | 0022 | [Switch to motedis](#0022-switch-to-motedis)                 | Done                 | [#28](https://github.com/countzero/lego_eurobox_rack/pull/28) |
 | 0023 | [Angle-bracket frame](#0023-angle-bracket-frame)             | Done                 | [#30](https://github.com/countzero/lego_eurobox_rack/pull/30) |
 | 0024 | [Real profiles and castors](#0024-real-profiles-and-castors) | Done                 | [#33](https://github.com/countzero/lego_eurobox_rack/pull/33) |
+| 0025 | [Sixth level](#0025-sixth-level)                             | Done                 | [#35](https://github.com/countzero/lego_eurobox_rack/pull/35) |
 
 0003, 0005, 0006, 0007, 0008 and 0009 write disjoint files and run in one wave
 once 0002 is *Done*, each in its own worktree. They agree through the contracts
@@ -768,3 +769,43 @@ web export*, material names), `docs/roadmap.md`.
 
 **Open:** the castor's shape between the measured points is drawn by eye; the
 small fillets of the profile (R0.2, R0.5) are left out.
+
+## 0025 Sixth level
+
+**Goal:** a sixth level of three NextGen 2.0 Cycle 400 × 300 × 120 boxes
+under the top plate, every 120 box divided into one large and two small
+inserts, and the ColorClips in pairs of levels, the user's choices of
+2026-12-01.
+
+**Delivers:** `design/rack.json`, `blender/build_rack.py`,
+`blender/rack.blend`, `renders/*.png`, `web/rack.glb`, `web/src/*`,
+`bom/parts.csv`, `bom/cutlist.csv`, `bom/README.md`, `docs/design.md`,
+`docs/inserts.md`, `docs/assembly.md`, `docs/prices.md`,
+`docs/web_viewer.md`, `docs/accessibility.md` if it changes, `README.md`,
+`AGENTS.md` (*Project Overview*).
+
+**Acceptance:**
+
+- Level 6: 3 × `box.e120` (C2G43-12) on `angle.support` with its flat leg top
+  at 935, where the guard was; the guard at 1068–1072, top bars and top depth
+  beams 1072–1102, uprights 934 (138–1072), frame 1074 × 435 × 1102, top plate
+  top at 1123. The same numbers in `rack.json`, the scene's `outer_mm`, the
+  documents and the README; the 8 mm gap above the tallest box on every level.
+- `box.e120` 15, `angle.support` 30, `screw.m5x12_countersunk` and `tnut.m5`
+  216; the cut list packs 42 angles into 11 bars of 1980.
+- Every 120 box holds aidB's Set 1+2 (1 × 3613-100, 2 × 1813-100), the 3613
+  on the left seen from the front: `insert.set_mixed` × 15 in place of
+  `insert.set_half` and `insert.set_quarter`.
+- ColorClips: L1 and L2 blue, L3 and L4 turquoise, L5 and L6 light green;
+  `clip.blue`, `clip.turquoise` and `clip.lightgreen` 6 each. The viewer's panel
+  has six rows and its `#c=` fragment four characters.
+- `docs/design.md` → *Loads* follows the new masses: castor load at safety
+  factor 1.2, bottom bar sag, joint lever and tipping.
+- `build_rack.py` runs headless and a second run gives the same files;
+  `build_bom.py` runs twice with the same CSV files; `npm --prefix web run
+  build` runs clean. The renders frame the taller rack. The pull request lists
+  the `sources.md` rows to add on merge.
+
+**Open:** the castors keep little reserve at the design load. The article
+number of Set 1+2, EES43-05-100-04, was confirmed on aidB's page on
+2026-12-01.

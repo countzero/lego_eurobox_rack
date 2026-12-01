@@ -6,7 +6,7 @@ which wins where the two differ; the boxes were measured on 2026-10-28
 *Contracts*; `x`, `y` and `z` are the rack's coordinates (`x` to the right,
 `y` to the back, `z` up, origin on the floor at the front-left frame
 corner). Columns count 1-3 from the left seen from the
-front, levels 1-5 from the bottom.
+front, levels 1-6 from the bottom.
 
 ![Three-quarter view](../renders/three_quarter.png)
 
@@ -19,9 +19,9 @@ upright end stands against its bar and is held by the angle beside it, which
 works as a bracket (`angle.base` at the bottom, `angle.guard` at the top) and
 runs the full depth, so it also ties the front row to the back row. Eight
 depth beams and a structural top plate complete the frame. It stands on four
-braked castors under castor plates at the corners and holds 15 Eurobox
+braked castors under castor plates at the corners and holds 18 Eurobox
 NextGen 2.0 Cycle 400 × 300, short side with the handle at the front:
-3 × 220 on level 1 and 12 × 120 on levels 2-5. The back is open: a box comes
+3 × 220 on level 1 and 15 × 120 on levels 2-6. The back is open: a box comes
 out at the front and at the back. Every metal part and the castors come from
 motedis in one order (`docs/prices.md`).
 
@@ -36,10 +36,10 @@ motedis in one order (`docs/prices.md`).
 | `profile.upright`         | 8        | 1, 5         |
 | `profile.beam_depth`      | 8        | 5            |
 | `angle.base`              | 6        | 2, 5         |
-| `angle.support`           | 24       | 2, 7         |
+| `angle.support`           | 30       | 2, 7         |
 | `angle.guard`             | 6        | 2, 5         |
 | `plate.castor`            | 4        | 3, 6         |
-| `tnut.m5`                 | 192      | 4, 5, 7      |
+| `tnut.m5`                 | 216      | 4, 5, 7      |
 | `tnut.m6`                 | 84       | 4, 5, 6, 9   |
 | `bracket.inside_30`       | 24       | 5            |
 | `screw.m6x12_button`      | 68       | 5, 9         |
@@ -48,18 +48,17 @@ motedis in one order (`docs/prices.md`).
 | `screw.m8x35_socket`      | 4        | 6            |
 | `washer.m8`               | 8        | 6            |
 | `nut.m8_lock`             | 4        | 6            |
-| `screw.m5x12_countersunk` | 192      | 5, 7         |
+| `screw.m5x12_countersunk` | 216      | 5, 7         |
 | `cap.end_30`              | 8        | 8            |
 | `plate.top`               | 1        | 9            |
 | `bracket.plate`           | 20       | 9            |
 | `screw.wood_4_5x16`       | 20       | 9            |
 | `box.e220`                | 3        | 10           |
-| `box.e120`                | 12       | 10           |
-| `clip.blue`               | 3        | 10           |
+| `box.e120`                | 15       | 10           |
+| `clip.blue`               | 6        | 10           |
 | `clip.turquoise`          | 6        | 10           |
 | `clip.lightgreen`         | 6        | 10           |
-| `insert.set_quarter`      | 6        | 10           |
-| `insert.set_half`         | 6        | 10           |
+| `insert.set_mixed`        | 15       | 10           |
 
 Buy about ten spare `tnut.m5` and `tnut.m6`. Both are hammer nuts for B-type
 slot 8: they go into a slot from its open face, also where the slot is closed
@@ -69,14 +68,14 @@ made, and a forgotten one is added later without taking the frame apart.
 
 ### Order pre-machined
 
-- Profiles cut to size by motedis, one piece each: 8 × 797
+- Profiles cut to size by motedis, one piece each: 8 × 934
   (`profile.upright`), 4 × 1074 (`profile.bar_top`, `profile.bar_bottom`),
   8 × 375 (`profile.beam_depth`), all 30 × 30 B-type slot 8
   ([motedis 30x30][mo-30]). The cut list is `bom/cutlist.csv`. Cut to size
   only, no machining or holes.
-- Angles 40 × 40 × 4, anodised ([motedis angle][mo-angle]): 9 bars of
-  1980 mm, cut by motedis to 4 × 435 each ("Zuschnitt ganzer Stab"),
-  36 pieces: 6 `angle.base`, 24 `angle.support`, 6 `angle.guard`. Their holes
+- Angles 40 × 40 × 4, anodised ([motedis angle][mo-angle]): 11 bars of
+  1980 mm, cut by motedis to 4 × 435 each, the last to 2 ("Zuschnitt ganzer
+  Stab"), 42 pieces: 6 `angle.base`, 30 `angle.support`, 6 `angle.guard`. Their holes
   are drilled at home (step 2).
 - Castor plates: motedis Aluminium Plättchen 8 × 90, EN AW-5083, one 740 mm
   bar cut to 4 × 90 ([motedis plate][mo-plate]), 4 pieces of 90 × 90 × 8. Their
@@ -115,8 +114,8 @@ profile end keeps the joint from closing.
 
 **Parts:** `profile.upright` × 8.
 
-1. Check that each upright is 797 long with square ends. Either end can be the
-   bottom (`z` 138); the other is the top (`z` 935).
+1. Check that each upright is 934 long with square ends. Either end can be the
+   bottom (`z` 138); the other is the top (`z` 1072).
 2. Name the uprights by position: front row `F0`, `F1`, `F2`, `F3` at `x` 0,
    348, 696, 1044 (left edge of the profile), back row `B0` to `B3` at the same
    `x`, `y` 405. Write the name on a piece of tape at the top end.
@@ -124,14 +123,15 @@ profile end keeps the joint from closing.
    on each face that carries angles (the inner `x` faces; `F1`, `F2`, `B1`,
    `B2` have two) the flat leg of each angle:
 
-| Angle           | Level | Flat leg | Fixing leg on the upright | Mark on the upright (from bottom end) |
-| --------------- | ----- | -------- | ------------------------- | ------------------------------------- |
-| `angle.base`    | 1     | 138-142  | 138-178, leg up           | 0 (underside of flat leg, on the bar) |
-| `angle.support` | 2     | 383-387  | 347-387, leg down         | 249 (top of flat leg)                 |
-| `angle.support` | 3     | 520-524  | 484-524, leg down         | 386 (top of flat leg)                 |
-| `angle.support` | 4     | 657-661  | 621-661, leg down         | 523 (top of flat leg)                 |
-| `angle.support` | 5     | 794-798  | 758-798, leg down         | 660 (top of flat leg)                 |
-| `angle.guard`   | guard | 931-935  | 895-935, leg down         | 797 (top end, under the top bar)      |
+| Angle           | Level | Flat leg  | Fixing leg on the upright | Mark on the upright (from bottom end) |
+| --------------- | ----- | --------- | ------------------------- | ------------------------------------- |
+| `angle.base`    | 1     | 138-142   | 138-178, leg up           | 0 (underside of flat leg, on the bar) |
+| `angle.support` | 2     | 383-387   | 347-387, leg down         | 249 (top of flat leg)                 |
+| `angle.support` | 3     | 520-524   | 484-524, leg down         | 386 (top of flat leg)                 |
+| `angle.support` | 4     | 657-661   | 621-661, leg down         | 523 (top of flat leg)                 |
+| `angle.support` | 5     | 794-798   | 758-798, leg down         | 660 (top of flat leg)                 |
+| `angle.support` | 6     | 931-935   | 895-935, leg down         | 797 (top of flat leg)                 |
+| `angle.guard`   | guard | 1068-1072 | 1032-1072, leg down       | 934 (top end, under the top bar)      |
 
 The `z` of a mark is the mark plus 138.
 
@@ -140,7 +140,7 @@ by side, the marks line up with the square.
 
 ## Step 2: Drill and countersink the angles
 
-**Parts:** `angle.base` × 6, `angle.support` × 24, `angle.guard` × 6.
+**Parts:** `angle.base` × 6, `angle.support` × 30, `angle.guard` × 6.
 
 Every angle has 4 holes, 2 per end, in the leg that lies against the upright
 (the vertical leg of `angle.base`, the hanging leg of the others), on the
@@ -149,12 +149,13 @@ and `y` 420), and 11 and 28 mm from the inner face of the flat leg.
 
 | Angle           | Level | Hole centres in the upright leg, `z` |
 | --------------- | ----- | ------------------------------------ |
-| `angle.base`    | 1     | 213, 230                             |
-| `angle.support` | 2     | 432, 415                             |
-| `angle.support` | 3     | 569, 552                             |
-| `angle.support` | 4     | 706, 689                             |
-| `angle.support` | 5     | 843, 826                             |
-| `angle.guard`   | guard | 980, 963                             |
+| `angle.base`    | 1     | 153, 170                             |
+| `angle.support` | 2     | 372, 355                             |
+| `angle.support` | 3     | 509, 492                             |
+| `angle.support` | 4     | 646, 629                             |
+| `angle.support` | 5     | 783, 766                             |
+| `angle.support` | 6     | 920, 903                             |
+| `angle.guard`   | guard | 1057, 1040                           |
 
 `angle.base` and `angle.guard` are also the joints of the uprights, so they get
 4 more holes, 2 per end, in the flat leg: on the centre line of the bar's slot,
@@ -164,7 +165,7 @@ between them. All hole positions are a proposal of this guide (`UNVERIFIED`),
 chosen so the heads clear the inner corner of the angle and the hole at 28
 stays 8 mm from the tip of the 40 mm leg.
 
-That makes 192 holes: 4 in each `angle.support`, 8 in each `angle.base` and
+That makes 216 holes: 4 in each `angle.support`, 8 in each `angle.base` and
 `angle.guard`.
 
 1. Mark one `angle.support`, punch, drill 5.5 mm with the hand drill. Use it
@@ -215,14 +216,14 @@ underneath.
 
 ## Step 4: Hammer nuts
 
-**Parts:** `tnut.m5` × 192, `tnut.m6` × 84.
+**Parts:** `tnut.m5` × 216, `tnut.m6` × 84.
 
 All nuts are hammer nuts, so each can go in when its part is fitted. Where
 they go:
 
 | Slot                                                              | Nuts                                 |
 | ----------------------------------------------------------------- | ------------------------------------ |
-| Each inner `x` face of an upright that carries angles (12)        | 12 × `tnut.m5` (6 angles × 2 screws) |
+| Each inner `x` face of an upright that carries angles (12)        | 14 × `tnut.m5` (7 angles × 2 screws) |
 | Top slot of each bottom bar, beside each base angle end (12)      | 2 × `tnut.m5`                        |
 | Bottom slot of each top bar, beside each guard angle end (12)     | 2 × `tnut.m5`                        |
 | Inner `y` face of each upright, top end, under the top beam (8)   | 1 × `tnut.m6`                        |
@@ -232,7 +233,7 @@ they go:
 | Inner slot of the top bars, at each plate bracket (20)            | 1 × `tnut.m6`                        |
 | Bottom slots of bar and depth beam under each castor plate (4)    | 4 × `tnut.m6`                        |
 
-That is 192 `tnut.m5` for the angles: 144 in the uprights' slots and 48 in
+That is 216 `tnut.m5` for the angles: 168 in the uprights' slots and 48 in
 the bars' slots (24 in the bottom bars' top slots, 24 in the top bars' bottom
 slots), used in steps 5 and 7. And 84 `tnut.m6`: 48 for the 24 brackets
 (2 each, step 5), 16 for the 4 castor plates (step 6) and 20 for the plate
@@ -284,16 +285,16 @@ can damage the slot lips ([cnc-zubehoer][cnc-hm]).
    upright plumb with the spirit level, both directions.
 3. **Top bars and guard angles.** Lay a `profile.bar_top` on the top ends of
    each row of uprights. Fit each `angle.guard` the same way, hanging leg
-   against the uprights, flat leg under the top bars (`z` 931-935); its flat
-   leg screws go in from below, through the empty level 5 bay. Snug only.
+   against the uprights, flat leg under the top bars (`z` 1068-1072); its
+   flat leg screws go in from below, through the empty level 6 bay. Snug only.
 4. **Top depth beams.** Fit the 4 top depth beams between the top bars, one
-   over each upright pair, flush with the bars (`z` 935-965), and their
+   over each upright pair, flush with the bars (`z` 1072-1102), and their
    16 brackets:
    - Upright to top depth beam, 8: on the upright's inner `y` face, under the
      top depth beam.
    - Top depth beam to bar, 8: on the side of the top depth beam towards its
      bay in the corner with the bar's inner face, above the guard (within
-     `z` 935-965).
+     `z` 1072-1102).
    No bracket sits on an upright face that carries an angle, so the angles
    stay clear.
 5. **Square and tighten.** With every screw snug, check the diagonals of the
@@ -302,7 +303,7 @@ can damage the slot lips ([cnc-zubehoer][cnc-hm]).
 
 **Check:**
 
-- Frame 1074 × 435 × 857 (`z` 108-965 once on castors); with the top plate
+- Frame 1074 × 435 × 994 (`z` 108-1102 once on castors); with the top plate
   1114 × 483 at the top.
 - Clear width 318 between neighbouring uprights at top and bottom.
 - Diagonals of front, back, top and bottom equal within 2 mm.
@@ -344,15 +345,15 @@ flat on the plate.
 and beam; every castor fork inside the frame outline seen from above; every
 castor swivels freely with the brake off; every brake locks wheel and swivel;
 the frame stands level; the plates run `z` 100-108, the bottom bars
-`z` 108-138, the top at 965.
+`z` 108-138, the top at 1102.
 
 A plate taken off later, for instance to change a castor, frees its corner
 bottom beam: clamp the beam first.
 
 ## Step 7: Support angles, from the bottom up
 
-**Parts:** `angle.support` × 24, `screw.m5x12_countersunk` × 96,
-`tnut.m5` × 96.
+**Parts:** `angle.support` × 30, `screw.m5x12_countersunk` × 120,
+`tnut.m5` × 120.
 
 ![Angle detail](../renders/angle_detail.png)
 
@@ -360,8 +361,8 @@ Each angle runs the full depth, `y` 0-435, and is held by 2 screws at each end
 into the inner slot of a front and a back upright. Fit one level at a time,
 from the bottom up:
 
-1. **Levels 2-5, `angle.support`, 6 per level.** Flat leg on top, hanging leg
-   down along the upright; flat leg top at 447, 584, 721, 858.
+1. **Levels 2-6, `angle.support`, 6 per level.** Flat leg on top, hanging leg
+   down along the upright; flat leg top at 387, 524, 661, 798, 935.
 2. Before tightening each angle, set the spirit level across the pair of
    angles of one column and on each angle along its length. Tighten to about
    3 N·m (`UNVERIFIED`).
@@ -407,9 +408,9 @@ nothing is taken apart ([BM Profiles][bm-nuts]).
    at `x` 90, 165, 242, 317, 472, 632, 776, 850, 926 and 999: 10 at the front
    and 10 at the back, four in each outer column and two in the middle one,
    clear of the depth-beam brackets on the right of each upright. The free leg
-   lies flush with the top of the bar (`z` 965). Snug the screws.
+   lies flush with the top of the bar (`z` 1102). Snug the screws.
 3. Lay the plate on top, 20 overhang at the sides and 24 at the front and the
-   back, its top at 986; mark through the bracket holes from below.
+   back, its top at 1123; mark through the bracket holes from below.
 4. Lift off, pre-drill 2.5 mm at each mark, at most 14 mm deep (depth stop),
    so at least 5 mm of wood stays above the screw tip; lay the plate back and
    screw from below, 1 `screw.wood_4_5x16` per bracket.
@@ -420,33 +421,34 @@ is equal on opposite sides; nothing shows on top.
 
 ## Step 10: Boxes, ColorClips and inserts
 
-**Parts:** `box.e220` × 3, `box.e120` × 12, `clip.blue` × 3,
-`clip.turquoise` × 6, `clip.lightgreen` × 6, `insert.set_quarter` × 6,
-`insert.set_half` × 6.
+**Parts:** `box.e220` × 3, `box.e120` × 15, `clip.blue` × 6,
+`clip.turquoise` × 6, `clip.lightgreen` × 6, `insert.set_mixed` × 15.
 
 ![Box pulled out](../renders/drawer_out.png)
 
 1. Clip one ColorClip pack (2 rings) per box, one ring on each handle frame,
-   one colour per insert type (table below).
-2. Inserts: two rows across the 300 side, each 133 wide; the cells of a row run
-   along the 400 side from the front. A set fills 266 × 365 (quarter
-   266 × 364) of the 265 × 365 inner top (box tolerance ±5). The end walls of
-   two inserts stand right behind each handle, a closed grip pocket gripped
-   from outside (`UNVERIFIED`; roadmap 0004 measured the wall, not the handle).
-3. Level 1 takes `box.e220`, levels 2-5 `box.e120`. Fill level 1 first. Each
+   one colour per pair of levels (table below).
+2. Inserts: one Set 1+2 per 120 box, in two rows across the 300 side, each
+   133 wide: the 3613 in the left row seen from the front, the two 1813 one
+   behind the other in the right row. A set fills 266 × 365 of the 265 × 365
+   inner top (box tolerance ±5). The end walls of two inserts stand right
+   behind each handle, a closed grip pocket gripped from outside
+   (`UNVERIFIED`; roadmap 0004 measured the wall, not the handle).
+3. Level 1 takes `box.e220`, levels 2-6 `box.e120`. Fill level 1 first. Each
    box goes in with its short side to the front; push it in until it is
    centred, 18.5 behind the front and the back face of the frame. Nothing stops
    it there: pushed on, it comes out at the other side.
 
 ![Inserts from above](../renders/inserts_top.png)
 
-| Box                | Class | Layout  | Inserts                                    | ColorClip         |
-| ------------------ | ----- | ------- | ------------------------------------------ | ----------------- |
-| `L1.C1` to `L1.C3` | 220   | none    | none                                       | `clip.blue`       |
-| `L2.C1` to `L2.C3` | 120   | half    | `insert.set_half`: 2 × 3613 (133 × 365)    | `clip.turquoise`  |
-| `L3.C1` to `L3.C3` | 120   | half    | `insert.set_half`: 2 × 3613 (133 × 365)    | `clip.turquoise`  |
-| `L4.C1` to `L4.C3` | 120   | quarter | `insert.set_quarter`: 4 × 1813 (133 × 182) | `clip.lightgreen` |
-| `L5.C1` to `L5.C3` | 120   | quarter | `insert.set_quarter`: 4 × 1813 (133 × 182) | `clip.lightgreen` |
+| Box                | Class | Layout | Inserts                                                                   | ColorClip         |
+| ------------------ | ----- | ------ | ------------------------------------------------------------------------- | ----------------- |
+| `L1.C1` to `L1.C3` | 220   | none   | none                                                                      | `clip.blue`       |
+| `L2.C1` to `L2.C3` | 120   | mixed  | `insert.set_mixed`: 1 × 3613 (133 × 365) left, 2 × 1813 (133 × 182) right | `clip.blue`       |
+| `L3.C1` to `L3.C3` | 120   | mixed  | `insert.set_mixed`: 1 × 3613 (133 × 365) left, 2 × 1813 (133 × 182) right | `clip.turquoise`  |
+| `L4.C1` to `L4.C3` | 120   | mixed  | `insert.set_mixed`: 1 × 3613 (133 × 365) left, 2 × 1813 (133 × 182) right | `clip.turquoise`  |
+| `L5.C1` to `L5.C3` | 120   | mixed  | `insert.set_mixed`: 1 × 3613 (133 × 365) left, 2 × 1813 (133 × 182) right | `clip.lightgreen` |
+| `L6.C1` to `L6.C3` | 120   | mixed  | `insert.set_mixed`: 1 × 3613 (133 × 365) left, 2 × 1813 (133 × 182) right | `clip.lightgreen` |
 
 **Check, every box:** it slides in and out without catching, the rim runs
 between the hanging legs; pulled out by 270 mm (`pull_out.travel`) to the
@@ -456,7 +458,7 @@ front or to the back it stays on its legs, and it comes out entirely at
 ## Final checks and moving the rack
 
 - Levels horizontal across and along, every column.
-- All 15 boxes in and centred, none rubbing.
+- All 18 boxes in and centred, none rubbing.
 - Every screw tight; check again after the first week of use.
 - **Angle screws and diagonals:** the base and guard angles alone hold the
   uprights to the bars. Check their screws and the diagonals again after the
@@ -473,13 +475,15 @@ front or to the back it stays on its legs, and it comes out entirely at
 - A box takes at most 25 kg, the maker's rating ([aidB 120][aidb-12],
   [aidB 220][aidb-22]). Keep the heavy boxes low.
 - Each castor is rated 60 kg ([motedis castor][mo-castor]). The full rack in
-  the design case, about 170 kg (`DERIVED`), on all four castors of a level
-  floor puts about 42.5 kg on each, 51 kg with a safety factor of 1.2 (`DERIVED`, see `design.md`).
-- **Tipping:** an empty rack can tip forward (or backward) when a child hangs
-  on a pulled-out box: the ASTM F2057-23 test load of 27.2 kg on the edge of
-  one extended box tips it unless about 5.9 kg of LEGO is in the rack
-  ([CPSC][cpsc-csu]; `DERIVED`, see `design.md`). The EN 75 N drawer test
-  passes with a factor of 3.20 (`DERIVED`). The brakes stop rolling, not
+  the design case, about 197 kg (`DERIVED`), on all four castors of a level
+  floor puts about 49.2 kg on each, 59.0 kg with a safety factor of 1.2: almost
+  no reserve (`DERIVED`, see `design.md`). Fill the boxes no denser than
+  typical sorted LEGO.
+- **Tipping:** the ASTM F2057-23 test load of 27.2 kg on the edge of one
+  extended box leaves the empty rack a factor of only 1.01 against tipping
+  forward (or backward); with every box out it tips ([CPSC][cpsc-csu];
+  `DERIVED`, see `design.md`). The EN 75 N drawer test passes with a factor
+  of 3.61 (`DERIVED`). The brakes stop rolling, not
   tipping. Fill the bottom level first and keep the rack loaded, pull one box
   at a time, never more than its 270 mm travel.
 - Never load the rack without the top plate (step 9): without it the middle
@@ -501,10 +505,12 @@ front or to the back it stays on its legs, and it comes out entirely at
 4. motedis publishes no load rating for its hammer nuts; the 3 N·m for the
    M5 angle screws and the load the angle joints hold are estimates
    (`UNVERIFIED`, `design.md` → *Joints*).
-5. A free-standing rack used by children tips under the 27.2 kg child test
-   unless about 5.9 kg of LEGO is in it (`DERIVED`); a wall strap would
+5. A free-standing rack used by children holds the 27.2 kg child test on one
+   box only by a factor of 1.01 when empty (`DERIVED`); a wall strap would
    remove that limit, but a strapped rack no longer opens at the back. To be
    decided by the user.
+6. The castors carry 59.0 of their 60 kg at the design density and safety
+   factor 1.2 (`DERIVED`); a castor rated for more would restore a reserve.
 
 [mo-hm]: https://www.motedis.com/de/Hammermutter-B-Typ-Nut-8-M6
 [mo-winkel]: https://www.motedis.com/de/Winkel-30-B-Typ-Nut-8

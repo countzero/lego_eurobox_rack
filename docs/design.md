@@ -8,7 +8,7 @@ Read when changing the rack. Every number here is a copy of
 
 | Decision                                                   | Reason                                                                                                                                                                                                                                                                 | Source                                            |
 | ---------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------- |
-| 3 columns, 5 levels, short side to front                   | The user's layout: one level of 220 mm boxes at the bottom, four levels of 120 mm boxes with inserts above, drawer style                                                                                                                                               | the user                                          |
+| 3 columns, 6 levels, short side to front                   | The user's layout: one level of 220 mm boxes at the bottom, five levels of 120 mm boxes with inserts above, drawer style; the sixth level under the top plate added in roadmap 0025                                                                                    | the user                                          |
 | Eurobox NextGen 2.0 Cycle 400 × 300, anthracite            | One vendor (ab-in-die-BOX, aidB) for boxes, inserts and ColorClips; the short 300 side with the closed handle faces the front                                                                                                                                          | the user; `sources.md` → *Boxes*                  |
 | Box envelope narrowed to 400 × 300                         | The user agreed that 600 × 400 boxes do not fit                                                                                                                                                                                                                        | the user                                          |
 | Box envelope narrowed to NextGen 2.0                       | The 40 × 40 × 4 angles leave 238 mm between the leg tips; the measured 264 mm NextGen foot keeps 13 mm on each leg centred and 7 mm pushed to one side; the user agreed that only NextGen 2.0 boxes are planned for (roadmap 0022) and to the 7 mm (roadmap 0004)      | the user                                          |
@@ -21,14 +21,17 @@ Read when changing the rack. Every number here is a copy of
 | No slides, no slide tape, no pull-out stop                 | The user's choice; a box comes out like from an open shelf and slides on the bare aluminium of the flat legs; the slots stay open for an industrial look, only the eight bar ends get caps                                                                             | the user                                          |
 | No back stop: boxes pull out to the front and to the back  | The user's choice; each box sits centred in the depth and pulls out 270 mm at either end; the rack must stand free in the room; the angle brackets keep the frames square                                                                                              | the user                                          |
 | One 1074 mm bar front and back, top and bottom             | One piece over all three columns, no holes; the uprights stand between the bars, held by the base and guard angles as brackets, so no profile is machined                                                                                                              | the user                                          |
-| No joint plates; the angle brackets keep the frames square | The real CPL3030 / CPT3030 webs would block the level 1 and level 5 boxes; at each upright end the base or guard angle beside it is screwed into both the upright and the bar (*Joints*, `UNVERIFIED`)                                                                 | the user; *Joints*                                |
-| Bottom bars 30 × 30, top plate structural                  | With castors only at the corners the middle uprights hang between them; top bar with the screwed top plate and bottom bar share their load: about 1.3 mm sag long-term, 4.75 mm for a 30 × 30 bar alone                                                                | `DERIVED` in *Loads*                              |
+| No joint plates; the angle brackets keep the frames square | The real CPL3030 / CPT3030 webs would block the level 1 and level 6 boxes; at each upright end the base or guard angle beside it is screwed into both the upright and the bar (*Joints*, `UNVERIFIED`)                                                                 | the user; *Joints*                                |
+| Bottom bars 30 × 30, top plate structural                  | With castors only at the corners the middle uprights hang between them; top bar with the screwed top plate and bottom bar share their load: about 1.5 mm sag long-term, 5.49 mm for a 30 × 30 bar alone                                                                | `DERIVED` in *Loads*                              |
 | 4 braked castors 75 mm, 60 kg                              | motedis 06.07.02 with total lock, 100 high, back hole 11, offset 24; on a level floor all four castors carry the load and keep the design load on each of them under its 60 kg at safety 1.2; the brakes keep the rack still while a box is pulled                     | the user; `sources.md` → *motedis order*; *Loads* |
 | Castor plates 90 × 90 × 8 under the corners                | EN AW-5083 plate under bar and bottom depth beam, castor centre 45 in from both outer faces, so the fork's boss at the back hole (Ø23.5, `MEASURED`) stays inside the outline; swept, the wheel passes the outline by 17.8 and the brake by 36.2, both below the plate | the user; `sources.md` → *motedis order*          |
 | Castor bolt through the plate into a lock nut              | An 8 mm plate holds too little thread; a 9 mm hole, a washer and a DIN 985 lock nut on top hold the castor instead                                                                                                                                                     | *Joints*                                          |
 | Bottom depth beams flush with the bars' undersides         | Bar and beam give the castor plate one flat face, 108 above the floor                                                                                                                                                                                                  | `DERIVED` below                                   |
 | Top plate built and structural                             | 21 mm birch, screwed from below with 20 brackets into the top bars' inner slots, nothing visible on top; it stiffens the top chord so the bottom bars can be 30 × 30                                                                                                   | `sources.md` → *Top plate*; *Loads*               |
 | Inserts only in the 120 boxes                              | aidB NextGen insert sets made for 400 × 300 × 120; the 220 boxes stay open                                                                                                                                                                                             | `sources.md` → *Inserts*                          |
+| Sixth level of 120 boxes under the plate                   | The user's choice (roadmap 0025): three more C2G43-12; no NextGen 2.0 is lower than 120 or smaller than 400 × 300, and a box narrower than the 238 mm between the leg tips would fall through                                                                          | the user; `sources.md` → *Boxes*                  |
+| Set 1+2 in every 120 box                                   | The user's choice (roadmap 0025): one 3613 in the left row and two 1813 in the right row seen from the front; one aidB set, 1 × 3613-100 and 2 × 1813-100, for all 15 boxes                                                                                            | the user; `sources.md` → *Inserts*                |
+| ColorClips in pairs of levels                              | The user's choice (roadmap 0025): blue on L1 and L2, turquoise on L3 and L4, light green on L5 and L6; with one insert set in every 120 box, the colour marks the height band                                                                                          | the user                                          |
 
 ## Box envelope
 
@@ -169,19 +172,19 @@ the fit check use.
 
 | Item                         | Value                                                                                      |
 | ---------------------------- | ------------------------------------------------------------------------------------------ |
-| Outer width × depth × height | 1074 × 435 × 965, the frame itself; 986 to the top of the plate                            |
+| Outer width × depth × height | 1074 × 435 × 1102, the frame itself; 1123 to the top of the plate                          |
 | Clear width per column       | 318 between uprights, 310 between hanging legs, 238 between leg tips                       |
-| Upright length               | 797 (138 to 935), x 0, 348, 696, 1044                                                      |
+| Upright length               | 934 (138 to 1072), x 0, 348, 696, 1044                                                     |
 | Bottom bar                   | 30 × 30, 1074 long, 108 to 138                                                             |
-| Top bar                      | 30 × 30, 1074 long, 935 to 965                                                             |
-| Depth beam                   | 375 long, 108 to 138 and 935 to 965                                                        |
+| Top bar                      | 30 × 30, 1074 long, 1072 to 1102                                                           |
+| Depth beam                   | 375 long, 108 to 138 and 1072 to 1102                                                      |
 | Castor height                | 100 (wheel 75, offset 24)                                                                  |
 | Castor plate                 | 90 × 90 × 8, 100 to 108, castor centre 45 in from both outer faces (x 45, 1029; y 45, 390) |
 | Angle                        | 40 × 40 × 4, 435 long                                                                      |
-| Tip guard                    | `angle.guard`, flat leg 931 to 935                                                         |
+| Tip guard                    | `angle.guard`, flat leg 1068 to 1072                                                       |
 | Box position                 | front at y 18.5, (435 - 398) / 2, centred in the depth                                     |
 | Pull-out travel, removal     | 270, 400, to the front and to the back                                                     |
-| Top plate                    | 1114 × 483 × 21, top at 986, corners R10, edges broken 1.5, grain along 1114               |
+| Top plate                    | 1114 × 483 × 21, top at 1123, corners R10, edges broken 1.5, grain along 1114              |
 
 | Level | Class | Floor (flat leg top) | Tallest box top | Next flat leg bottom | Angle           |
 | ----- | ----- | -------------------- | --------------- | -------------------- | --------------- |
@@ -190,9 +193,10 @@ the fit check use.
 | 3     | 120   | 524                  | 649             | 657                  | `angle.support` |
 | 4     | 120   | 661                  | 786             | 794                  | `angle.support` |
 | 5     | 120   | 798                  | 923             | 931                  | `angle.support` |
+| 6     | 120   | 935                  | 1060            | 1068                 | `angle.support` |
 | guard |       |                      |                 |                      | `angle.guard`   |
 
-The frame from bar bottom to top is 857 (965 - 108). The uprights are 797; the
+The frame from bar bottom to top is 994 (1102 - 108). The uprights are 934; the
 bottom bars are 30 × 30 and sit flush with the bottom depth beams. The build
 stops unless these heights add up: plate on castor, bar on plate, uprights
 between the bars, the same 8 mm gap on every level and the guard under the
@@ -202,20 +206,23 @@ top bar.
 
 ```
          |<------------------------------ 1074 frame ------------------------------->|
-   986 -#############################################################################   top plate 21
-   965 - ++=======================================================================++
-   931 - ||#####             #####||#####             #####||#####             #####||   angle.guard, top joint brackets
+  1123 -#############################################################################   top plate 21
+  1102 - ++=======================================================================++
+  1068 - ||#####             #####||#####             #####||#####             #####||   angle.guard, top joint brackets
          ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-         ||  |    120, 1/4     |  ||  |    120, 1/4     |  ||  |    120, 1/4     |  ||   L5
+         ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||   L6
+   935 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
+         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
+         ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||   L5
    798 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
          ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-         ||  |    120, 1/4     |  ||  |    120, 1/4     |  ||  |    120, 1/4     |  ||   L4
+         ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||   L4
    661 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
          ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-         ||  |    120, 1/2     |  ||  |    120, 1/2     |  ||  |    120, 1/2     |  ||   L3
+         ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||   L3
    524 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
          ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-         ||  |    120, 1/2     |  ||  |    120, 1/2     |  ||  |    120, 1/2     |  ||   L2
+         ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||  |    120, 1+2     |  ||   L2
    387 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
          ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
          ||  |       220       |  ||  |       220       |  ||  |       220       |  ||   L1
@@ -233,8 +240,8 @@ top bar.
          30<----- 318 clear ----->30<----- 318 clear ----->30<----- 318 clear ----->30
 ```
 
-`#####` at 931 is `angle.guard`, `##` at 387-798 `angle.support`, and `L_` and
-`_J` at 142 `angle.base`. The top bar at 935-965 and the bottom bar at 108-138
+`#####` at 1068 is `angle.guard`, `##` at 387-935 `angle.support`, and `L_` and
+`_J` at 142 `angle.base`. The top bar at 1072-1102 and the bottom bar at 108-138
 run in one piece over all three columns. Each upright stands between them,
 held at each end by the base or guard angle beside it, which is screwed into
 both the upright and the bar; no profile is drilled. The castors stand under
@@ -247,11 +254,13 @@ hang from the top bar, stiffened by the screwed top plate, and stand on the
 ```
           front                             back
          |<-------------------- 435 ------------------->|
-   986 -##################################################################   top plate 21, screwed to the top bars from below
-   965 - |+--+====================================+--+|   top bar, top depth beam
-   931 - |[==========================================]|   angle.guard, screwed up into the top bars
+  1123 -##################################################################   top plate 21, screwed to the top bars from below
+  1102 - |+--+====================================+--+|   top bar, top depth beam
+  1068 - |[==========================================]|   angle.guard, screwed up into the top bars
          ||  |                                    |  ||
-   798 - |[==========================================]|   L5  angle.support, 435 long
+   935 - |[==========================================]|   L6  angle.support, 435 long
+         ||  |                                    |  ||
+   798 - |[==========================================]|   L5
          ||  |                                    |  ||
    661 - |[==========================================]|   L4
          ||  |                                    |  ||
@@ -290,7 +299,7 @@ uprights' inner slots, two per end, so the hanging leg stays smooth for the
 rim. Hole centres sit 15 mm from each end and 11 and 28 mm from the inner face
 of the flat leg (`UNVERIFIED` proposal): the hole at 28 stays 8 mm from the leg
 tip, the head at 11 clears the root by 6 mm. In z: base 153, 170; L2 372, 355;
-L3 509, 492; L4 646, 629; L5 783, 766; guard 920, 903. An M5x12 reaches
+L3 509, 492; L4 646, 629; L5 783, 766; L6 920, 903; guard 1057, 1040. An M5x12 reaches
 8 mm past the leg's back face: into the 6 mm hammer nut behind the 2.2 mm lip,
 5.8 mm engaged, and 1 mm short of the 9 mm slot's floor.
 
@@ -314,10 +323,10 @@ angles' screws go up into the top bar's bottom slot, countersunk from below.
 | Castor plate under a corner               | 4     | 1 `plate.castor`, 4 `screw.m6x16_countersunk`, 4 `tnut.m6`; it joins bar and beam, so the corner has no bottom bracket                                                                                                                                         |
 | Castor to plate                           | 4     | 1 `castor.brake_75`, 1 `screw.m8x35_socket` up through the plate's 9 mm hole, 2 `washer.m8`, 1 `nut.m8_lock` on the plate                                                                                                                                      |
 | Top plate to top bar                      | 20    | 1 `bracket.plate` with 1 `screw.m6x12_button` and 1 `tnut.m6` in the bar's inner slot, 1 `screw.wood_4_5x16` from below into the plate                                                                                                                         |
-| Angle end to upright                      | 72    | support angles, 48 ends: 2 `screw.m5x12_countersunk`, 2 `tnut.m5`; base and guard angles, 24 ends: 2 `screw.m5x12_countersunk` and 2 `tnut.m5` into the upright, 2 and 2 into the bar                                                                          |
+| Angle end to upright                      | 84    | support angles, 60 ends: 2 `screw.m5x12_countersunk`, 2 `tnut.m5`; base and guard angles, 24 ends: 2 `screw.m5x12_countersunk` and 2 `tnut.m5` into the upright, 2 and 2 into the bar                                                                          |
 
-That makes 24 `bracket.inside_30` and 192 `screw.m5x12_countersunk` and
-`tnut.m5` (48 × 2 + 24 × 4). The bottom bars and the bottom depth beams both
+That makes 24 `bracket.inside_30` and 216 `screw.m5x12_countersunk` and
+`tnut.m5` (60 × 2 + 24 × 4). The bottom bars and the bottom depth beams both
 run 108-138, so the castor plate lies flat under both and the uprights stand
 on the bar at 138. At the middle uprights each bottom depth beam is held by a
 bracket on each side; at a corner the castor plate alone joins bar and beam
@@ -348,25 +357,25 @@ friction μ 0.2, the angle's alloy is unknown, so fy 160 MPa is assumed, and
 the flat leg works over an effective width of 30 mm.
 
 - Demand: pushing the loaded rack on its castors takes about 100 N; over the
-  lever from bar centre to bar centre (z 123 to 950, 0.827 m) and 16 joints
-  that is 100 N × 0.827 m / 16 = 5.2 N·m per joint.
+  lever from bar centre to bar centre (z 123 to 1087, 0.964 m) and 16 joints
+  that is 100 N × 0.964 m / 16 = 6.0 N·m per joint.
 - An angle bracket working in tension opens at about
   min(slip 2 × 0.2 × 3000 N = 1200 N; flat leg 1160 N) × 32 mm ≈ 37 N·m; a
   bracket bending at its heel gives way at about 12.8 N·m.
 - Per sway direction 12 brackets work in tension, so the frames take about
-  360–540 N pushed sideways at the top bar before the first joint slips or
-  yields. The 4 corner joints, with only one bracket that bends at its heel
+  310–460 N pushed sideways at the top bar before the first joint slips or
+  yields (360–540 N over the 0.827 m lever before roadmap 0025). The 4 corner joints, with only one bracket that bends at its heel
   in one sway direction, act almost as hinges then.
-- The top joint of a middle upright carries about 206 N (74 % top-chord share
-  of P = 278 N, *Loads*): by friction of its 4 M5 in the upright's slots, 52 N
-  each against about 600 N (factor about 11.5), and by its 4 M5 in the bar's
-  slot in tension with prying, about 150 N each against 3 kN. The bottom
+- The top joint of a middle upright carries about 238 N (74 % top-chord share
+  of P = 322 N, *Loads*): by friction of its 4 M5 in the upright's slots, 60 N
+  each against about 600 N (factor about 10), and by its 4 M5 in the bar's
+  slot in tension with prying, about 175 N each against 3 kN. The bottom
   joints bear in contact.
 
 The risk is a screw working loose from rolling, which a check after the first
 moves covers (`assembly.md`). Real joint plates (motedis CPL3030 / CPT3030)
 fill the corner between their arms; on the outer faces they would reach 49 mm
-into the path of the level 1 boxes and 36 mm into that of the level 5 boxes,
+into the path of the level 1 boxes and 36 mm into that of the level 6 boxes,
 at the front and the back, so the rack has none.
 
 There is no back stop: a box pushed on through comes out at the other side,
@@ -385,18 +394,18 @@ rests on them is no more certain than they are.
 
 | Item                      | Calculation                                                                      | Mass, kg   | Status                              |
 | ------------------------- | -------------------------------------------------------------------------------- | ---------- | ----------------------------------- |
-| 30 × 30 profile           | 13.672 m × 0.848 kg/m                                                            | 11.59      | DERIVED from motedis' CAD           |
-| Angles                    | 15.66 m × (40 + 36) × 4 mm² × 2.7 g/cm³ = 0.82 kg/m                              | 12.85      | DERIVED, alloy density `UNVERIFIED` |
+| 30 × 30 profile           | 14.768 m × 0.848 kg/m                                                            | 12.52      | DERIVED from motedis' CAD           |
+| Angles                    | 18.27 m × (40 + 36) × 4 mm² × 2.7 g/cm³ = 0.82 kg/m                              | 15.00      | DERIVED, alloy density `UNVERIFIED` |
 | Brackets                  | 44 × 0.02 kg (Dold 66895 `VERIFIED`)                                             | 0.88       | DERIVED                             |
 | Wood screws               | 20 × screw                                                                       | about 0.1  | UNVERIFIED                          |
-| Screws, nuts, washers     | about 2, less the M8 core bolts (0.38), plus 48 M5 screws and hammer nuts (0.22) | about 1.84 | UNVERIFIED                          |
+| Screws, nuts, washers     | about 2, less the M8 core bolts (0.38), plus 72 M5 screws and hammer nuts (0.33) | about 1.95 | UNVERIFIED                          |
 | Castors                   | 4 × about 0.30 kg (motedis states no mass for 06.07.02)                          | about 1.2  | UNVERIFIED                          |
 | Castor plates             | 4 × 0.09 × 0.09 × 0.008 m³ × 2660 kg/m³                                          | 0.69       | DERIVED, density `UNVERIFIED`       |
-| Frame                     | sum                                                                              | about 29.2 | DERIVED                             |
-| Boxes                     | 12 × 0.80 + 3 × 1.18 (aidB `VERIFIED`)                                           | 13.14      | DERIVED                             |
-| Inserts                   | estimate                                                                         | about 5    | UNVERIFIED                          |
+| Frame                     | sum                                                                              | about 32.3 | DERIVED                             |
+| Boxes                     | 15 × 0.80 + 3 × 1.18 (aidB `VERIFIED`)                                           | 15.54      | DERIVED                             |
+| Inserts                   | estimate, 15 sets                                                                | about 6.3  | UNVERIFIED                          |
 | Top plate                 | 0.538 m² × 14.3 kg/m², 21 mm                                                     | about 7.7  | DERIVED                             |
-| Empty rack with top plate | 29.2 + 13.14 + 5 + 7.7                                                           | about 55.0 | DERIVED                             |
+| Empty rack with top plate | 32.3 + 15.54 + 6.3 + 7.7                                                         | about 61.8 | DERIVED                             |
 
 **LEGO bulk density.**
 
@@ -409,10 +418,11 @@ rests on them is no more certain than they are.
 | Solid ABS (INEOS Terluran GP-35; that LEGO uses it is `UNVERIFIED`)              | 1.04 kg/l, the impossible ceiling       | VERIFIED                       |
 
 The rack uses low 0.25, typical 0.40 and design 0.60 kg/l (sorted drawers of
-small parts). The boxes hold 12 × 11 l + 3 × 20 l = 192 l (aidB's nominal
-volumes, `VERIFIED`; 196 l from the inner dimensions), so 48, 76.8 and
-115.2 kg. The top plate is part of the structure, so the design total is
-55.0 + 115.2 = 170.2 kg, the typical one 55.0 + 76.8 = 131.8 kg.
+small parts). The boxes hold 15 × 11 l + 3 × 20 l = 225 l (aidB's nominal
+volumes, `VERIFIED`; 229 l from the inner dimensions), so 56.3, 90 and
+135 kg. The top plate is part of the structure, so the design total is
+61.8 + 135 = 196.8 kg, the typical one 61.8 + 90 = 151.8 kg (170.2 and
+131.8 kg with five levels, before roadmap 0025).
 
 **Castor rating.** Blickle's rule T = (E + Z) / n × S, with S = 1.0–1.5 for
 manual transport indoors over obstacles below 5 % of the wheel diameter in its
@@ -420,15 +430,17 @@ guide (`VERIFIED`, https://www.blickle.de/ratgeber/tragfaehigkeit) and
 S = 1.3–2.0 in its catalogue (`VERIFIED`,
 http://www.servicecaster.com/caster-brands/Blickle_Catalog/Blickle_Catalog.pdf),
 and n = 4: on a level floor all four castors carry the load, the user's
-agreement in roadmap 0023. Design case at S = 1.2: 170.2 / 4 × 1.2 = 51.1 kg
-against 60 kg per castor; at S = 1.3, 55.3 kg; the castor holds up to
-S = 60 × 4 / 170.2 = 1.41, inside the catalogue's range. Typical case: 39.5 kg
-at S 1.2, 49.4 kg at S 1.5. Thresholds above 3.75 mm (5 % of 75) lie outside
-the rule's indoor case: push slowly.
+agreement in roadmap 0023. Design case at S = 1.2: 196.8 / 4 × 1.2 = 59.0 kg
+against 60 kg per castor; at S = 1.3, 64.0 kg, over the rating; the castor
+holds up to S = 60 × 4 / 196.8 = 1.22, inside the guide's range but below the
+catalogue's 1.3. Typical case: 45.5 kg at S 1.2, 56.9 kg at S 1.5. The sixth
+level leaves the castors almost no reserve at the design density: fill the
+boxes no denser than typical, or choose a castor rated for more. Thresholds
+above 3.75 mm (5 % of 75) lie outside the rule's indoor case: push slowly.
 
 **Bottom bar sag.** Castor centres L = 984 apart, each middle upright
-a = 318 from a castor (x 363 and 711), P = W / 6 = 1670 N / 6 ≈ 278 N per
-middle upright (W from the 170.2 kg design total), E = 70 GPa. Under two equal
+a = 318 from a castor (x 363 and 711), P = W / 6 = 1931 N / 6 ≈ 322 N per
+middle upright (W from the 196.8 kg design total), E = 70 GPa. Under two equal
 loads placed symmetrically the frame sags most at mid-span,
 d = P a (3L² - 4a²) / (24 ΣEI). The middle uprights hang from the top chord
 and stand on the bottom bar, so both carry P in proportion to their stiffness.
@@ -440,12 +452,12 @@ plywood has E∥ = 9 858 N/mm² from the Metsä Wood DoP for 21 mm birch and
 
 | Case                                                                 | Sag, mm             |
 | -------------------------------------------------------------------- | ------------------- |
-| 30 × 30 bottom bar alone (I = 2.77 cm⁴, `DERIVED` from motedis' CAD) | 4.75                |
-| With the 30 × 30 top bar                                             | 2.37                |
-| Plus the top plate laid on, not connected                            | 1.6                 |
-| Plate screwed at about 75 mm in the outer bays, short-term           | about 1.0           |
-| Plate screwed at about 75 mm in the outer bays, long-term            | about 1.3           |
-| Rigid connection, the lower bound                                    | 0.6 short, 0.7 long |
+| 30 × 30 bottom bar alone (I = 2.77 cm⁴, `DERIVED` from motedis' CAD) | 5.49                |
+| With the 30 × 30 top bar                                             | 2.74                |
+| Plus the top plate laid on, not connected                            | 1.85                |
+| Plate screwed at about 75 mm in the outer bays, short-term           | about 1.2           |
+| Plate screwed at about 75 mm in the outer bays, long-term            | about 1.5           |
+| Rigid connection, the lower bound                                    | 0.7 short, 0.8 long |
 
 The bar-only rows use motedis' I = 2.77 cm⁴, taken from its CAD file
 (`DERIVED`; Dold gives 2.68 cm⁴ for the same section type). With the screws
@@ -453,9 +465,10 @@ the top chord's effective I lies between the γ method's rows for 50 and
 100 mm spacing: about 9.6–11.9 cm⁴ short-term, 6.8–8.5 cm⁴ long-term. The
 shear between plate and bar acts only in the outer 318 mm segments and is zero
 between the middle uprights, hence four brackets in each outer bay and two in
-the middle one; each screw takes about 250–390 N, below the 0.8–1 kN a 4.5 mm
+the middle one; each screw takes about 290–450 N, below the 0.8–1 kN a 4.5 mm
 wood screw holds (`UNVERIFIED`). The 30 × 30 bottom bar carries about 26 % of
-the bending moment: about 13 MPa. Without the screwed plate, during assembly,
+the bending moment: about 15 MPa. Every value scales with W, so the sixth
+level of roadmap 0025 raised them all by 196.8 / 170.2 = 1.16. Without the screwed plate, during assembly,
 the rack must not be loaded beyond empty. The corner uprights stand 30 mm
 outside the castors, which lifts the middle slightly; that is ignored, so the
 values are conservative. All values are `DERIVED`.
@@ -465,13 +478,13 @@ values are conservative. All values are `DERIVED`.
 - The worst wheel contact lies at y 45 + 24 = 69 at the front (366 at the
   back), the wheel swung in; the centre of mass at y 217.5; lever
   217.5 - 69 = 148.5 mm.
-- The empty rack with its top plate, 55.0 kg, restores 55.0 × 0.1485
-  = 8.17 kg·m. One 120 box with its inserts (about 1.2 kg) pulled 270 mm out
-  shifts 0.33 kg·m, leaving 7.84 kg·m.
+- The empty rack with its top plate, 61.8 kg, restores 61.8 × 0.1485
+  = 9.18 kg·m. One 120 box with its inserts (about 1.2 kg) pulled 270 mm out
+  shifts 0.33 kg·m, leaving 8.85 kg·m.
 - EN 14749 / EN 16122 (`SECONDARY`, via the CPSC rule text): 75 N (7.65 kg) on
   the front of one extended drawer, drawers empty. The box front at
   y 18.5 - 270 = -251.5 lies 69 + 251.5 = 320.5 mm in front of the wheel
-  contact: 7.65 × 0.3205 = 2.45 kg·m against 7.84, passes with factor 3.20.
+  contact: 7.65 × 0.3205 = 2.45 kg·m against 8.85, passes with factor 3.61.
   EN 14749 applies from 600 mm height and tests drawers without a stop at
   two-thirds extension, which 270 of 398 meets (`SECONDARY`, the summary in
   the US Federal Register 2022-01689).
@@ -479,14 +492,14 @@ values are conservative. All values are `DERIVED`.
   https://www.cpsc.gov/Business--Manufacturing/Business-Education/Business-Guidance/Clothing-Storage-Units):
   27.2 kg (60 lb) on the top edge of the extended element. Not binding (the
   rack is no clothing storage unit), but the only test built for a child. One
-  box out on the empty rack: 27.2 × 0.3205 = 8.72 kg·m against 7.84: the rack
-  tips. All 15 boxes out to the front (about 18.2 kg, 4.90 kg·m) leave
-  8.17 - 4.90 = 3.27 kg·m: it tips.
-- With LEGO spread evenly the one-box case passes from about 5.9 kg of LEGO:
-  (8.72 + 0.33) / 0.1485 - 55.0 = 5.9 kg. Ballast for the empty rack at
-  factor 1.2, low and central: one box out (1.2 × 8.72 + 0.33) / 0.1485 - 55.0
-  = 17.7 kg; every box out to one side (1.2 × 8.72 + 4.90) / 0.1485 - 55.0
-  = 48.5 kg.
+  box out on the empty rack: 27.2 × 0.3205 = 8.72 kg·m against 8.85: it
+  holds, by a factor of 1.01, which is no margin. All 18 boxes out to the
+  front (about 21.8 kg, 5.88 kg·m) leave 9.18 - 5.88 = 3.30 kg·m: it tips.
+- With five levels (before roadmap 0025) the empty rack weighed 55.0 kg and
+  tipped in the one-box case; it passed from about 5.9 kg of LEGO.
+- Ballast for the empty rack at factor 1.2, low and central: one box out
+  (1.2 × 8.72 + 0.33) / 0.1485 - 61.8 = 10.9 kg; every box out to one side
+  (1.2 × 8.72 + 5.88) / 0.1485 - 61.8 = 48.3 kg.
 - Until roadmap 0004 these lines used a lever of 0.3385 m, left from the
   125 mm castor's wheel contact at y 86; the 75 mm castor of 0023 puts it at
   y 69. The 1 mm the measured box moves the front adds little: with the front
@@ -502,22 +515,20 @@ values are conservative. All values are `DERIVED`.
 
 ## Inserts and ColorClips
 
-The twelve 120 boxes take aidB NextGen insert sets, 100 mm high, in two rows
-of 133 mm across the 300 side, from fine to coarse top to bottom: set 1/4
-(4 × 1813-100) on L5 and L4, set 1/2 (2 × 3613-100) on L3 and L2. The 220
-boxes on L1 have none. The handles
+The fifteen 120 boxes on L2 to L6 each take aidB's NextGen insert Set 1+2,
+100 mm high, in two rows of 133 mm across the 300 side: one 3613-100 in the
+left row seen from the front, two 1813-100 in the right row (roadmap 0025).
+The 220 boxes on L1 have none. The handles
 are closed grip pockets, gripped from outside; the insert end walls stand
 behind them (`UNVERIFIED`). Details, drawings and fit in `docs/inserts.md`.
 
 Each box carries a ColorClip ring on both handles, one pack of two per box,
-one colour per insert type in neighbouring cool hues, lighter towards the top:
-blue on L1 (220, no inserts), turquoise on L2 and L3 (set 1/2), light green on
-L4 and L5 (set 1/4) (`rack.json` → `color_clips.levels`, sRGB from aidB's
-photo, `UNVERIFIED`).
+one colour per pair of levels in neighbouring cool hues, lighter towards the
+top: blue on L1 and L2, turquoise on L3 and L4, light green on L5 and L6
+(`rack.json` → `color_clips.levels`, sRGB from aidB's photo, `UNVERIFIED`).
 `color_clips.colours` lists all nine colours aidB sells, and
-`color_clips.presets` five alternatives to try in the web viewer
-(`docs/web_viewer.md` → *ColorClips*); the model and the parts list follow
-`levels` alone.
+`color_clips.presets` five alternatives, which no code reads at present; the
+model, the viewer's "Reset" and the parts list follow `levels` alone.
 
 ## Contracts
 
@@ -538,27 +549,26 @@ and `planned` for a part that is designed but not yet bought (none at present).
 | `profile.bar_bottom`      | profile   | 2        | build  |
 | `profile.beam_depth`      | profile   | 8        | build  |
 | `angle.base`              | angle     | 6        | build  |
-| `angle.support`           | angle     | 24       | build  |
+| `angle.support`           | angle     | 30       | build  |
 | `angle.guard`             | angle     | 6        | build  |
 | `bracket.inside_30`       | connector | 24       | build  |
 | `plate.castor`            | connector | 4        | build  |
 | `screw.m6x12_button`      | fastener  | 68       | build  |
 | `screw.m6x16_countersunk` | fastener  | 16       | build  |
 | `tnut.m6`                 | fastener  | 84       | build  |
-| `screw.m5x12_countersunk` | fastener  | 192      | build  |
-| `tnut.m5`                 | fastener  | 192      | build  |
+| `screw.m5x12_countersunk` | fastener  | 216      | build  |
+| `tnut.m5`                 | fastener  | 216      | build  |
 | `screw.m8x35_socket`      | fastener  | 4        | build  |
 | `washer.m8`               | fastener  | 8        | build  |
 | `nut.m8_lock`             | fastener  | 4        | build  |
 | `castor.brake_75`         | castor    | 4        | build  |
 | `cap.end_30`              | finish    | 8        | build  |
-| `box.e120`                | box       | 12       | build  |
+| `box.e120`                | box       | 15       | build  |
 | `box.e220`                | box       | 3        | build  |
-| `clip.blue`               | box       | 3        | build  |
+| `clip.blue`               | box       | 6        | build  |
 | `clip.turquoise`          | box       | 6        | build  |
 | `clip.lightgreen`         | box       | 6        | build  |
-| `insert.set_half`         | insert    | 6        | build  |
-| `insert.set_quarter`      | insert    | 6        | build  |
+| `insert.set_mixed`        | insert    | 15       | build  |
 | `plate.top`               | plate     | 1        | build  |
 | `bracket.plate`           | connector | 20       | build  |
 | `screw.wood_4_5x16`       | fastener  | 20       | build  |
@@ -593,7 +603,7 @@ render but `inserts_top`:
 | `renders/side.png`          | Orthographic, from the left                                                           |
 | `renders/three_quarter.png` | Perspective, front left, slightly from above                                          |
 | `renders/drawer_out.png`    | Three-quarter, box `L3.C2` pulled out by `pull_out.travel` (270 mm)                   |
-| `renders/inserts_top.png`   | Orthographic from above, the twelve 120 boxes with their inserts, staged in four rows |
+| `renders/inserts_top.png`   | Orthographic from above, the fifteen 120 boxes and their inserts, staged in five rows |
 | `renders/angle_detail.png`  | Close-up of one support angle with the boxes above and below                          |
 | `renders/exploded.png`      | Perspective, front right from above, the rack exploded (`explode` at 1)               |
 
@@ -611,8 +621,8 @@ which is glTF `+z`.
 | `angle.base.L1.C<column>.<left/right>`, `angle.support.L<level>…`, `angle.guard.C<column>…` | one angle, child of `frame`                                              | `{ "part": "angle.base" }` and so on                                                                                                                                                                         |
 | `bracket.<n>`, `bracket.plate.<side>.<n>`, `plate.castor.<n>`, `castor.brake_75.<n>`        | one bracket, castor plate or castor, child of `frame`                    | `{ "part": "<part ID>" }`                                                                                                                                                                                    |
 | `<part ID>.<n>`                                                                             | one screw, nut, washer or end cap, child of the part it sits in or holds | none; its mesh carries `{ "part": "<part ID>", "kind": "fastener" or "cap" }`                                                                                                                                |
-| `box.L<level>.C<column>`                                                                    | one box and, as children, its inserts and its ColorClip rings; 15 nodes  | `{ "kind": "box", "part": "box.e120" or "box.e220", "level": 1-5, "column": 1-3, "class": "120" or "220", "model": "<box_models key>", "travel": 0.27, "pull_axis": [0, 0, 1], "sides": ["front", "back"] }` |
-| `insert.L<level>.C<column>.R<row>.<cell>.<type>`                                            | one insert, child of its box node                                        | `{ "kind": "insert", "type": "<type>", "part": "insert.set_half" or "insert.set_quarter" }`                                                                                                                  |
+| `box.L<level>.C<column>`                                                                    | one box and, as children, its inserts and its ColorClip rings; 18 nodes  | `{ "kind": "box", "part": "box.e120" or "box.e220", "level": 1-6, "column": 1-3, "class": "120" or "220", "model": "<box_models key>", "travel": 0.27, "pull_axis": [0, 0, 1], "sides": ["front", "back"] }` |
+| `insert.L<level>.C<column>.R<row>.<cell>.<type>`                                            | one insert, child of its box node                                        | `{ "kind": "insert", "type": "<type>", "part": "insert.set_mixed" }`                                                                                                                                         |
 | `clip.L<level>.C<column>.<colour>.<front/back>`                                             | the ColorClip ring of one handle, child of its box node                  | `{ "kind": "clip", "colour": "<color_clips.levels value>" }`                                                                                                                                                 |
 | `plate.top`                                                                                 | the top plate                                                            | `{ "kind": "plate", "part": "plate.top", "status": "build", "plywood": { … } }`                                                                                                                              |
 
@@ -656,8 +666,8 @@ rounded to 1e-6 m and 1e-7, the JSON has no spaces. The boxes' meshes have
 their slivers removed after the rounding (near-coincident vertices welded at
 0.01 mm, degenerate faces dissolved, coplanar faces within 0.5° merged), which
 leaves their size checks unchanged. There are no panel and no back stop nodes. The scene's extras carry
-`{ "rack_schema": 3, "outer_mm": [1074, 435, 965] }`. Columns count 1-3 from
-the left seen from the front, levels 1-5 from the bottom. `pull_axis` points to
+`{ "rack_schema": 3, "outer_mm": [1074, 435, 1102] }`. Columns count 1-3 from
+the left seen from the front, levels 1-6 from the bottom. `pull_axis` points to
 the front; moving a box node by `travel` along it pulls the box, its inserts
 and its rings out together. When `sides` contains `"back"`, the viewer pulls
 the box the other way, along `-pull_axis`, for a click on its back half.

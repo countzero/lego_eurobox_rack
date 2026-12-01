@@ -3,6 +3,24 @@
 This changelog follows [Common Changelog](https://common-changelog.org) and this
 project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2026-12-01
+
+_Still not ready to build: the angle joints hold on an estimated tightening torque, the castors carry almost their rated 60 kg at the design load, and an empty rack holds the child test on one pulled-out box only by a factor of 1.01 ([roadmap](https://github.com/countzero/lego_eurobox_rack/blob/main/docs/roadmap.md))._
+
+_Upgrade note: the uprights grow from 797 to 934 mm and the rack from 965 to 1102 mm, the top plate's top from 986 to 1123 mm, so uprights already cut do not fit. The bars, depth beams, angles, castor plates, castors and the top plate stay valid. Order 8 new uprights, 6 more support angles (11 bars of 1980 mm instead of 9), 24 more M5 countersunk screws and hammer nuts, 3 more C2G43-12, 3 more ColorClip packs and one insert Set 1+2 per 120 mm box; six sets 1/2 and six sets 1/4 already bought hold the same inserts for twelve boxes._
+
+### Added
+
+- **Breaking:** add a sixth level of three 120 mm boxes under the top plate: uprights 934 mm, frame 1074 × 435 × 1102 mm, top plate top at 1123 mm, 30 support angles, 216 M5 screws and hammer nuts; the motedis order comes to 506.51–516.31 €, the whole rack with boxes to 881.84–891.64 € ([#35](https://github.com/countzero/lego_eurobox_rack/pull/35))
+
+### Changed
+
+- Put aidB's insert Set 1+2 in every 120 mm box, one 3613 on the left and two 1813 on the right seen from the front, and set the ColorClips in pairs of levels: blue, turquoise and light green from the bottom ([#35](https://github.com/countzero/lego_eurobox_rack/pull/35))
+
+### Fixed
+
+- Correct the angle hole and level heights in the assembly guide, 60 mm too high since 0.7.0 ([#35](https://github.com/countzero/lego_eurobox_rack/pull/35))
+
 ## [1.0.0] - 2026-10-29
 
 _First release whose box dimensions are measured. Still not ready to build: the angle joints hold on an estimated tightening torque, and an empty rack can tip when a child hangs on a pulled-out box ([roadmap](https://github.com/countzero/lego_eurobox_rack/blob/main/docs/roadmap.md))._

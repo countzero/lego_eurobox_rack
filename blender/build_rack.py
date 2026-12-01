@@ -2083,7 +2083,7 @@ def main():
     box.location = home
 
     # Top view: frame and top plate hidden, every level with inserts taken out
-    # and staged in its own row, so all twelve 120 boxes and their inserts are
+    # and staged in its own row, so all fifteen 120 boxes and their inserts are
     # visible.
     hidden = [colls[n] for n in ("frame", "angles", "castors", "top_plate")]
     for coll in hidden:
