@@ -75,7 +75,7 @@ bars, the inserts up out of their boxes and the rings off the handles.
 The panel picks the ColorClip colour of each level; all three boxes of a level
 take it, on both handles.
 
-- One row per level, L5 at the top, each with the nine colours aidB sells as
+- One row per level, L6 at the top, each with the nine colours aidB sells as
   swatches (`rack.json` → `color_clips.colours`), named in English by their
   `name` (for example "Light green"). The order list adds the article number.
 - There are no presets; "Reset" sets the colours of `color_clips.levels`, the
@@ -83,21 +83,23 @@ take it, on both handles.
 - Below the rows: the weakest step between two neighbouring levels of
   different colour (CIEDE2000, marked below 20, where two levels are hard to
   tell apart) and the packs to order per colour with their article numbers.
-- The choice lives in the URL fragment as `#c=` and three base64url characters
+- The choice lives in the URL fragment as `#c=` and four base64url characters
   (`A`–`Z`, `a`–`z`, `0`–`9`, `-`, `_`). Each level is its index in
-  `Object.keys(color_clips.colours)` (0 to 8); the five indices form one
-  base-9 number with L1 as the lowest digit (9⁵ = 59049 < 64³), written
-  big-endian in base64url. Example: blue, turquoise, turquoise, purple,
-  purple (3, 4, 4, 2, 2) gives 3 + 4·9 + 4·81 + 2·729 + 2·6561 = 14943,
-  that is `#c=Dpf`.
+  `Object.keys(color_clips.colours)` (0 to 8); the six indices form one
+  base-9 number with L1 as the lowest digit (9⁶ = 531441 > 64³, < 64⁴),
+  written big-endian in base64url. Example: blue, turquoise, turquoise,
+  purple, purple, purple (3, 4, 4, 2, 2, 2) gives
+  3 + 4·9 + 4·81 + 2·729 + 2·6561 + 2·59049 = 133041, that is `#c=Agex`.
+  The width follows the number of levels in `rack.json`, so a link of three
+  characters from the five-level rack before roadmap 0025 is ignored.
 - The current colours of `rack.json` write no fragment at all, so a plain
   link and "Reset" show them. Any other pick rewrites the fragment without a
   history entry; a link with a fragment opens with that choice, and an edited
   fragment applies at once.
-- The old form `#clips=<L1>,<L2>,<L3>,<L4>,<L5>` with the keys of
+- The old form `#clips=<L1>,<L2>,<L3>,<L4>,<L5>,<L6>` with the keys of
   `color_clips.colours`, for example
-  `#clips=blue,lightgreen,lightgreen,purple,purple`, still opens and is
-  rewritten to `#c=`. A fragment that does not decode to five known colours
+  `#clips=blue,lightgreen,lightgreen,purple,purple,purple`, still opens and is
+  rewritten to `#c=`. A fragment that does not decode to six known colours
   is ignored and the panel starts at the current colours. The fragment never
   leaves the browser, so the link works on GitHub Pages and offline alike.
 - The picker only previews: it changes neither `rack.json` nor the model. The

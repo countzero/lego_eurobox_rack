@@ -112,11 +112,11 @@
             }
         },
         "bottom_bar": { "type": "30x30 B-type slot 8", "depth": 30, "height": 30, "bottom": 108, "top": 138, "length": 1074 },
-        "top_bar": { "type": "30x30 B-type slot 8", "bottom": 935, "top": 965, "length": 1074 },
-        "upright": { "bottom": 138, "top": 935, "length": 797 },
+        "top_bar": { "type": "30x30 B-type slot 8", "bottom": 1072, "top": 1102, "length": 1074 },
+        "upright": { "bottom": 138, "top": 1072, "length": 934 },
         "upright_x": [0, 348, 696, 1044],
         "upright_y": [0, 405],
-        "depth_beam": { "length": 375, "bottom": { "bottom": 108, "top": 138 }, "top": { "bottom": 935, "top": 965 } },
+        "depth_beam": { "length": 375, "bottom": { "bottom": 108, "top": 138 }, "top": { "bottom": 1072, "top": 1102 } },
         "upright_joints": {
             "by": "the angles: angle.base at the bottom, angle.guard at the top",
             "note": "No profile is drilled or machined. Each upright end stands against its bar, held by the 40 x 40 x 4 angle beside it, which works as a bracket: 2 screw.m5x12_countersunk per end through the upright leg into the upright's slot and 2 through the flat leg into the bar's slot (angles.holes.flat_leg). The middle uprights get one on each side, the corner uprights one on the inner side",
@@ -207,12 +207,13 @@
         { "level": 2, "class": "120", "floor": 387, "angle": "angle.support" },
         { "level": 3, "class": "120", "floor": 524, "angle": "angle.support" },
         { "level": 4, "class": "120", "floor": 661, "angle": "angle.support" },
-        { "level": 5, "class": "120", "floor": 798, "angle": "angle.support" }
+        { "level": 5, "class": "120", "floor": 798, "angle": "angle.support" },
+        { "level": 6, "class": "120", "floor": 935, "angle": "angle.support" }
     ],
-    "tip_guard": { "flat_leg_bottom": 931, "angle": "angle.guard" },
+    "tip_guard": { "flat_leg_bottom": 1068, "angle": "angle.guard" },
     "box_position": { "front_y": 18.5, "note": "centred in the 435 depth, (435 - 398) / 2; no back stop" },
     "pull_out": { "travel": 270, "removal": 400, "sides": ["front", "back"] },
-    "outer": { "width": 1074, "depth": 435, "height": 965 },
+    "outer": { "width": 1074, "depth": 435, "height": 1102 },
     "explode": {
         "note": "the exploded view, mm a part moves from its place, in three steps so nothing passes through another part: the boxes straight out to the front, far enough that they stay in front of the rack while the rest moves (the build checks this), then their levels spread upwards (box_levels_apart) so each level's inserts clear the box above; then the rest, the uprights lifting off the bottom bars (uprights_up) as the top bars lift off the uprights (top_up), the inserts lifting out and the rings coming off. Castors stay on the floor, so every part moves up from the one below it. Set by eye, no fact",
         "castor_plates_up": 80,
@@ -240,7 +241,7 @@
         "overhang": 20,
         "width": 1114,
         "depth": 483,
-        "top": 986,
+        "top": 1123,
         "mounts": {
             "part": "bracket.plate",
             "screw": "screw.wood_4_5x16",
@@ -265,22 +266,22 @@
             "1813": { "length": 182, "width": 133 }
         },
         "layouts": {
-            "half": [["3613"], ["3613"]],
-            "quarter": [["1813", "1813"], ["1813", "1813"]]
+            "mixed": [["3613"], ["1813", "1813"]]
         },
-        "sets": { "half": "insert.set_half", "quarter": "insert.set_quarter" },
-        "layout_note": "two rows across the 300 side, each 133 wide; the cells of a row run along the 400 side from the front",
-        "order": "from fine to coarse, top to bottom: quarter on L5 and L4, half on L3 and L2, the 220 boxes on L1 without inserts",
+        "sets": { "mixed": "insert.set_mixed" },
+        "layout_note": "two rows across the 300 side, each 133 wide, the first on the left seen from the front; the cells of a row run along the 400 side from the front",
+        "order": "every 120 box alike, the user's choice of 2026-12-01: aidB's Set 1+2, the 3613 in the left row seen from the front and the two 1813 in the right row; the 220 boxes on L1 without inserts",
         "boxes": {
-            "L2.C1": "half", "L2.C2": "half", "L2.C3": "half",
-            "L3.C1": "half", "L3.C2": "half", "L3.C3": "half",
-            "L4.C1": "quarter", "L4.C2": "quarter", "L4.C3": "quarter",
-            "L5.C1": "quarter", "L5.C2": "quarter", "L5.C3": "quarter"
+            "L2.C1": "mixed", "L2.C2": "mixed", "L2.C3": "mixed",
+            "L3.C1": "mixed", "L3.C2": "mixed", "L3.C3": "mixed",
+            "L4.C1": "mixed", "L4.C2": "mixed", "L4.C3": "mixed",
+            "L5.C1": "mixed", "L5.C2": "mixed", "L5.C3": "mixed",
+            "L6.C1": "mixed", "L6.C2": "mixed", "L6.C3": "mixed"
         }
     },
     "color_clips": {
-        "rule": "one colour per insert type, neighbouring cool hues, lighter towards the top: blue on the 220 boxes, turquoise on the half sets, light green on the quarter sets; both handles of a box",
-        "levels": { "1": "blue", "2": "turquoise", "3": "turquoise", "4": "lightgreen", "5": "lightgreen" },
+        "rule": "one colour per pair of levels from the bottom, neighbouring cool hues, the user's choice of 2026-12-01: blue on L1 and L2, turquoise on L3 and L4, light green on L5 and L6; both handles of a box",
+        "levels": { "1": "blue", "2": "blue", "3": "turquoise", "4": "turquoise", "5": "lightgreen", "6": "lightgreen" },
         "colours": {
             "red": { "label": "Rot", "name": "Red", "article": "R200-00-01-SET", "srgb": "#F52B43" },
             "magenta": { "label": "Magenta", "name": "Magenta", "article": "R200-00-11-SET", "srgb": "#EB5E88" },
@@ -294,40 +295,39 @@
         },
         "srgb_note": "UNVERIFIED, median ring colour in aidB's photos: red, yellow and blue from the ColorClip photo, turquoise and purple from the boxes with fitted rings, magenta, green and light green from the user's samples, checked against aidB's ColorClip photos within CIE76 8, black from its ColorClip photo with the shadows trimmed",
         "presets": [
-            { "name": "By box type, bold", "why": "one colour per insert type; clear for every kind of colour vision", "levels": { "1": "red", "2": "blue", "3": "blue", "4": "yellow", "5": "yellow" } },
-            { "name": "By box type, calm", "why": "one colour per insert type without red or yellow; the largest steps between the groups", "levels": { "1": "blue", "2": "lightgreen", "3": "lightgreen", "4": "purple", "5": "purple" } },
-            { "name": "Five colours, every viewer", "why": "a colour per level with large steps for normal and red-green colour vision", "levels": { "1": "blue", "2": "green", "3": "turquoise", "4": "lightgreen", "5": "purple" } },
-            { "name": "Colour-blind safer", "why": "a colour per level without red, so red-green colour vision keeps every step", "levels": { "1": "magenta", "2": "yellow", "3": "blue", "4": "green", "5": "turquoise" } },
-            { "name": "Complementary steps", "why": "a colour per level, every pair of neighbouring levels close to complementary, so all four steps contrast alike", "levels": { "1": "red", "2": "turquoise", "3": "purple", "4": "yellow", "5": "blue" } }
+            { "name": "In pairs, bold", "why": "one colour per pair of levels; clear for every kind of colour vision", "levels": { "1": "red", "2": "red", "3": "blue", "4": "blue", "5": "yellow", "6": "yellow" } },
+            { "name": "In pairs, calm", "why": "one colour per pair of levels without red or yellow; the largest steps between the groups", "levels": { "1": "blue", "2": "blue", "3": "lightgreen", "4": "lightgreen", "5": "purple", "6": "purple" } },
+            { "name": "Six colours, every viewer", "why": "a colour per level with large steps for normal and red-green colour vision; yellow on L6 added by eye in roadmap 0025", "levels": { "1": "blue", "2": "green", "3": "turquoise", "4": "lightgreen", "5": "purple", "6": "yellow" } },
+            { "name": "Colour-blind safer", "why": "a colour per level without red, so red-green colour vision keeps every step; purple on L6 added by eye in roadmap 0025", "levels": { "1": "magenta", "2": "yellow", "3": "blue", "4": "green", "5": "turquoise", "6": "purple" } },
+            { "name": "Complementary steps", "why": "a colour per level, every pair of neighbouring levels close to complementary, so all five steps contrast alike; yellow on L6 added by eye in roadmap 0025", "levels": { "1": "red", "2": "turquoise", "3": "purple", "4": "yellow", "5": "blue", "6": "yellow" } }
         ]
     },
     "parts": [
-        { "id": "profile.upright", "category": "profile", "description": "Upright between the bars, no machining; each end held by the base or guard angle beside it", "material": "30x30 B-type slot 8", "length": 797, "quantity": 8, "unit": "piece", "status": "build" },
+        { "id": "profile.upright", "category": "profile", "description": "Upright between the bars, no machining; each end held by the base or guard angle beside it", "material": "30x30 B-type slot 8", "length": 934, "quantity": 8, "unit": "piece", "status": "build" },
         { "id": "profile.bar_top", "category": "profile", "description": "Top bar, front and back, one piece over all three columns, no holes; the guard angles are screwed up into its bottom slot", "material": "30x30 B-type slot 8", "length": 1074, "quantity": 2, "unit": "piece", "status": "build" },
         { "id": "profile.bar_bottom", "category": "profile", "description": "Bottom bar, front and back, one piece over all three columns, flush with the bottom depth beams; shares the middle uprights' load with the top plate and top bar; no holes, the base angles are screwed down into its top slot", "material": "30x30 B-type slot 8", "length": 1074, "quantity": 2, "unit": "piece", "status": "build" },
         { "id": "profile.beam_depth", "category": "profile", "description": "Depth beam between the front and the back bar at each upright, the top one flush with the top bars, the bottom one flush with the underside of the bottom bars", "material": "30x30 B-type slot 8", "length": 375, "quantity": 8, "unit": "piece", "status": "build" },
         { "id": "angle.base", "category": "angle", "description": "Level 1 support, flat leg at the bottom on the bottom bars; also the bottom joint of the uprights: 4 holes in the vertical leg into the uprights and 4 in the flat leg into the bars", "material": "40x40x4 anodised", "length": 435, "quantity": 6, "unit": "piece", "status": "build" },
-        { "id": "angle.support", "category": "angle", "description": "Level 2-5 support, flat leg on top, hanging leg guides the box below", "material": "40x40x4 anodised", "length": 435, "quantity": 24, "unit": "piece", "status": "build" },
-        { "id": "angle.guard", "category": "angle", "description": "Tip guard above level 5, same section and orientation as angle.support; also the top joint of the uprights: 4 holes in the hanging leg into the uprights and 4 in the flat leg up into the bars", "material": "40x40x4 anodised", "length": 435, "quantity": 6, "unit": "piece", "status": "build" },
+        { "id": "angle.support", "category": "angle", "description": "Level 2-6 support, flat leg on top, hanging leg guides the box below", "material": "40x40x4 anodised", "length": 435, "quantity": 30, "unit": "piece", "status": "build" },
+        { "id": "angle.guard", "category": "angle", "description": "Tip guard above level 6, same section and orientation as angle.support; also the top joint of the uprights: 4 holes in the hanging leg into the uprights and 4 in the flat leg up into the bars", "material": "40x40x4 anodised", "length": 435, "quantity": 6, "unit": "piece", "status": "build" },
         { "id": "bracket.inside_30", "category": "connector", "description": "Inside angle bracket 30 for B-type slot 8 (motedis Winkel 30 B-Typ Nut 8): upright to top depth beam (8), top depth beam to bar (8), bottom depth beam to bar on the beam's bay side at the middle uprights (4) and a second one on the other side there (4); at the corners the castor plate joins bottom bar and beam", "material": "die-cast zinc or aluminium", "quantity": 24, "unit": "piece", "status": "build" },
         { "id": "plate.castor", "category": "connector", "description": "Castor plate 90x90x8 under each corner, screwed into the bottom slots of the bottom bar and the bottom depth beam; 9 mm hole at 45/45 for the castor bolt, 4 countersunk holes for M6", "material": "EN AW-5083, motedis Aluminium Plaettchen 8x90", "length": 90, "width": 90, "quantity": 4, "unit": "piece", "status": "build" },
         { "id": "screw.m6x12_button", "category": "fastener", "description": "ISO 7380 M6x12, 2 per bracket.inside_30 (48) and 1 per bracket.plate (20)", "material": "steel 8.8, zinc-plated", "quantity": 68, "unit": "piece", "status": "build" },
         { "id": "screw.m6x16_countersunk", "category": "fastener", "description": "ISO 10642 M6x16 from below through the castor plates into the bottom slots, 4 per plate", "material": "steel 8.8, zinc-plated", "quantity": 16, "unit": "piece", "status": "build" },
         { "id": "tnut.m6", "category": "fastener", "description": "Hammer nut M6 B-type slot 8 for the brackets (48), the plate brackets (20) and the castor plates (16)", "material": "steel, zinc-plated", "quantity": 84, "unit": "piece", "status": "build" },
-        { "id": "screw.m5x12_countersunk", "category": "fastener", "description": "ISO 10642 M5x12 for the angles, flush in a countersunk hole so the hanging leg stays smooth: 4 per support angle, 8 per base and guard angle (4 into the uprights, 4 into the bars)", "material": "steel 8.8, zinc-plated", "quantity": 192, "unit": "piece", "status": "build" },
-        { "id": "tnut.m5", "category": "fastener", "description": "Hammer nut M5 B-type slot 8 for the angles, in the uprights' slots (144) and the bars' slots (48)", "material": "steel, zinc-plated", "quantity": 192, "unit": "piece", "status": "build" },
+        { "id": "screw.m5x12_countersunk", "category": "fastener", "description": "ISO 10642 M5x12 for the angles, flush in a countersunk hole so the hanging leg stays smooth: 4 per support angle, 8 per base and guard angle (4 into the uprights, 4 into the bars)", "material": "steel 8.8, zinc-plated", "quantity": 216, "unit": "piece", "status": "build" },
+        { "id": "tnut.m5", "category": "fastener", "description": "Hammer nut M5 B-type slot 8 for the angles, in the uprights' slots (168) and the bars' slots (48)", "material": "steel, zinc-plated", "quantity": 216, "unit": "piece", "status": "build" },
         { "id": "screw.m8x35_socket", "category": "fastener", "description": "ISO 4762 (DIN 912) M8x35 from inside the castor housing up through the back hole and the castor plate's 9 mm hole into a lock nut", "material": "stainless A2, at least A2-50", "quantity": 4, "unit": "piece", "status": "build" },
         { "id": "washer.m8", "category": "fastener", "description": "ISO 7089 (DIN 125 A) washer 8.4, one under the castor bolt's head inside the housing and one under its lock nut on the plate", "material": "steel, zinc-plated", "quantity": 8, "unit": "piece", "status": "build" },
         { "id": "nut.m8_lock", "category": "fastener", "description": "DIN 985 M8 lock nut on top of the castor plate, holding the castor bolt", "material": "steel 8, zinc-plated", "quantity": 4, "unit": "piece", "status": "build" },
         { "id": "castor.brake_75", "category": "castor", "description": "Swivel castor 75 mm with total-lock brake (motedis 06.07.02), 100 high, back hole 11, offset 24, 60 kg, under a castor plate at each corner", "material": "PU tread on PP", "quantity": 4, "unit": "piece", "status": "build" },
         { "id": "cap.end_30", "category": "finish", "description": "End cap 30x30 for the ends of the top and the bottom bars", "material": "plastic PA, black", "quantity": 8, "unit": "piece", "status": "build" },
-        { "id": "box.e120", "category": "box", "description": "Eurobox NextGen 2.0 Cycle 400x300x120, closed handles, anthracite (C2G43-12)", "material": "r-PP", "quantity": 12, "unit": "piece", "status": "build" },
+        { "id": "box.e120", "category": "box", "description": "Eurobox NextGen 2.0 Cycle 400x300x120, closed handles, anthracite (C2G43-12)", "material": "r-PP", "quantity": 15, "unit": "piece", "status": "build" },
         { "id": "box.e220", "category": "box", "description": "Eurobox NextGen 2.0 Cycle 400x300x220, closed handles, anthracite (C2G43-22), no inserts", "material": "r-PP", "quantity": 3, "unit": "piece", "status": "build" },
-        { "id": "clip.blue", "category": "box", "description": "ColorClip set blue, 2 rings (R200-00-02-SET), level 1", "material": "plastic", "quantity": 3, "unit": "piece", "status": "build" },
-        { "id": "clip.turquoise", "category": "box", "description": "ColorClip set turquoise, 2 rings (R200-00-12-SET), levels 2 and 3", "material": "plastic", "quantity": 6, "unit": "piece", "status": "build" },
-        { "id": "clip.lightgreen", "category": "box", "description": "ColorClip set light green, 2 rings (R200-00-13-SET), levels 4 and 5", "material": "plastic", "quantity": 6, "unit": "piece", "status": "build" },
-        { "id": "insert.set_half", "category": "insert", "description": "Insert set 1/2 for 400x300x120 (EES43-01-100-04): 2 x NextGen 3613-100", "material": "PS", "length": 365, "width": 266, "quantity": 6, "unit": "piece", "status": "build" },
-        { "id": "insert.set_quarter", "category": "insert", "description": "Insert set 1/4 for 400x300x120 (EES43-02-100-04): 4 x NextGen 1813-100", "material": "PS", "length": 364, "width": 266, "quantity": 6, "unit": "piece", "status": "build" },
+        { "id": "clip.blue", "category": "box", "description": "ColorClip set blue, 2 rings (R200-00-02-SET), levels 1 and 2", "material": "plastic", "quantity": 6, "unit": "piece", "status": "build" },
+        { "id": "clip.turquoise", "category": "box", "description": "ColorClip set turquoise, 2 rings (R200-00-12-SET), levels 3 and 4", "material": "plastic", "quantity": 6, "unit": "piece", "status": "build" },
+        { "id": "clip.lightgreen", "category": "box", "description": "ColorClip set light green, 2 rings (R200-00-13-SET), levels 5 and 6", "material": "plastic", "quantity": 6, "unit": "piece", "status": "build" },
+        { "id": "insert.set_mixed", "category": "insert", "description": "Insert set 1+2 for 400x300x120 (EES43-05-100-04): 1 x NextGen 3613-100 and 2 x NextGen 1813-100", "material": "PS", "length": 365, "width": 266, "quantity": 15, "unit": "piece", "status": "build" },
         { "id": "plate.top", "category": "plate", "description": "Top plate, birch plywood, grain along the 1114 length, corners rounded R10; structural, screwed to the top bars from below", "material": "21 mm birch plywood", "length": 1114, "width": 483, "quantity": 1, "unit": "piece", "status": "build" },
         { "id": "bracket.plate", "category": "connector", "description": "Angle bracket 30 (motedis Winkel 30 B-Typ Nut 8, as bracket.inside_30), one screw.m6x12_button and tnut.m6 in the top bars' inner slots, 10 per bar at top_plate.mounts.x", "material": "die-cast zinc or aluminium", "quantity": 20, "unit": "piece", "status": "build" },
         { "id": "screw.wood_4_5x16", "category": "fastener", "description": "Wood screw 4.5x16, pan head, from below through a bracket into a pre-drilled hole in the plate, 1 per bracket; at least 5 mm of wood stays above the tip", "material": "steel, zinc-plated", "quantity": 20, "unit": "piece", "status": "build" }

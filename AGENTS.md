@@ -6,8 +6,8 @@ through *Reference* at the end.
 
 ## Project Overview
 
-A rolling rack of 30 × 30 aluminium profiles for 15 Euroboxes 400 × 300
-(NextGen 2.0 Cycle), used as drawers for LEGO: 3 columns, 5 levels, the short
+A rolling rack of 30 × 30 aluminium profiles for 18 Euroboxes 400 × 300
+(NextGen 2.0 Cycle), used as drawers for LEGO: 3 columns, 6 levels, the short
 side of each box with its handle at the front, one long bar front and back on
 4 castors. The repository holds the specification, the Blender model and its
 renders, a web viewer, the parts and cut list, the price comparison and the

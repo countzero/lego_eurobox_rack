@@ -3,14 +3,14 @@ material,bar,stock_length,part_id,cut_length,start
 30x30 B-type slot 8,2,1074,profile.bar_bottom,1074,0
 30x30 B-type slot 8,3,1074,profile.bar_top,1074,0
 30x30 B-type slot 8,4,1074,profile.bar_top,1074,0
-30x30 B-type slot 8,5,797,profile.upright,797,0
-30x30 B-type slot 8,6,797,profile.upright,797,0
-30x30 B-type slot 8,7,797,profile.upright,797,0
-30x30 B-type slot 8,8,797,profile.upright,797,0
-30x30 B-type slot 8,9,797,profile.upright,797,0
-30x30 B-type slot 8,10,797,profile.upright,797,0
-30x30 B-type slot 8,11,797,profile.upright,797,0
-30x30 B-type slot 8,12,797,profile.upright,797,0
+30x30 B-type slot 8,5,934,profile.upright,934,0
+30x30 B-type slot 8,6,934,profile.upright,934,0
+30x30 B-type slot 8,7,934,profile.upright,934,0
+30x30 B-type slot 8,8,934,profile.upright,934,0
+30x30 B-type slot 8,9,934,profile.upright,934,0
+30x30 B-type slot 8,10,934,profile.upright,934,0
+30x30 B-type slot 8,11,934,profile.upright,934,0
+30x30 B-type slot 8,12,934,profile.upright,934,0
 30x30 B-type slot 8,13,375,profile.beam_depth,375,0
 30x30 B-type slot 8,14,375,profile.beam_depth,375,0
 30x30 B-type slot 8,15,375,profile.beam_depth,375,0
@@ -55,3 +55,9 @@ material,bar,stock_length,part_id,cut_length,start
 40x40x4 anodised,9,1980,angle.support,435,442
 40x40x4 anodised,9,1980,angle.support,435,881
 40x40x4 anodised,9,1980,angle.support,435,1320
+40x40x4 anodised,10,1980,angle.support,435,3
+40x40x4 anodised,10,1980,angle.support,435,442
+40x40x4 anodised,10,1980,angle.support,435,881
+40x40x4 anodised,10,1980,angle.support,435,1320
+40x40x4 anodised,11,1980,angle.support,435,3
+40x40x4 anodised,11,1980,angle.support,435,442

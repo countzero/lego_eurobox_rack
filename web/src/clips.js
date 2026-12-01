@@ -1,12 +1,12 @@
 // The ColorClips panel: one colour per level from rack.json → color_clips, kept
-// in the URL fragment as #c=<3 base64url chars> (docs/web_viewer.md → *ColorClips*).
+// in the URL fragment as #c=<4 base64url chars> (docs/web_viewer.md → *ColorClips*).
 import { color_clips as clips, levels, inserts, frame } from "../../design/rack.json";
 import { deltaE2000 } from "./colour.js";
 import { redraw } from "./redraw.js";
 
 const keys = Object.keys(clips.colours);
 const levelNumbers = levels.map((l) => l.level);
-const layoutNames = { half: "set 1/2", quarter: "set 1/4" };
+const layoutNames = { mixed: "set 1+2" };
 const current = levelNumbers.map((n) => clips.levels[String(n)]);
 const B64 = "ABCDEFGHIJKLMNOPQRSTUVWXYZabcdefghijklmnopqrstuvwxyz0123456789-_";
 const width = Math.ceil(Math.log(keys.length ** levelNumbers.length) / Math.log(64));

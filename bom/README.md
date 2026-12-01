@@ -53,10 +53,10 @@ or at least `min_rest`. The candidate with the least bought length wins, then
 the least waste, then the fewest bars. First-fit decreasing is not guaranteed
 optimal, but for these cuts it reaches the lower bound.
 
-| Material            | Bars                     | Cut length | Waste           |
-| ------------------- | ------------------------ | ---------- | --------------- |
-| 30x30 B-type slot 8 | 20 pieces cut to size    | 13672 mm   | none bought     |
-| 40x40x4 anodised    | 9 x 1980 mm, 4 cuts each | 15660 mm   | 2160 mm, 12.1 % |
+| Material            | Bars                                    | Cut length | Waste           |
+| ------------------- | --------------------------------------- | ---------- | --------------- |
+| 30x30 B-type slot 8 | 20 pieces cut to size                   | 14768 mm   | none bought     |
+| 40x40x4 anodised    | 11 x 1980 mm, 4 cuts each, the last 2   | 18270 mm   | 3510 mm, 16.1 % |
 
 Waste includes the end trim, the kerfs and the offcut at the end of each bar.
 
@@ -65,11 +65,11 @@ Waste includes the end trim, the kerfs and the offcut at the end of each bar.
 motedis cuts the profiles to size and the angle bars to the list, so you order
 the pieces below (`docs/prices.md`).
 
-| Material            | Pieces                                 | Part IDs                                     |
-| ------------------- | -------------------------------------- | -------------------------------------------- |
-| 30x30 B-type slot 8 | 4 x 1074 mm                            | `profile.bar_top`, `profile.bar_bottom`      |
-| 30x30 B-type slot 8 | 8 x 797 mm                             | `profile.upright`                            |
-| 30x30 B-type slot 8 | 8 x 375 mm                             | `profile.beam_depth`                         |
-| 40x40x4 anodised    | 9 bars of 1980 mm, each cut 4 x 435 mm | `angle.base`, `angle.support`, `angle.guard` |
+| Material            | Pieces                                                     | Part IDs                                     |
+| ------------------- | ---------------------------------------------------------- | -------------------------------------------- |
+| 30x30 B-type slot 8 | 4 x 1074 mm                                                | `profile.bar_top`, `profile.bar_bottom`      |
+| 30x30 B-type slot 8 | 8 x 934 mm                                                 | `profile.upright`                            |
+| 30x30 B-type slot 8 | 8 x 375 mm                                                 | `profile.beam_depth`                         |
+| 40x40x4 anodised    | 11 bars of 1980 mm, 10 cut 4 x 435 mm and 1 cut 2 x 435 mm | `angle.base`, `angle.support`, `angle.guard` |
 
 No profile is machined or drilled; see `parts.csv`.
