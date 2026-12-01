@@ -1,15 +1,15 @@
 # lego_eurobox_rack
 
-A rolling rack of 30 × 30 aluminium profiles that holds 15 Euroboxes NextGen
+A rolling rack of 30 × 30 aluminium profiles that holds 18 Euroboxes NextGen
 2.0 Cycle 400 × 300 from ab-in-die-BOX as LEGO drawers: 3 columns, one level of
-220 mm boxes at the bottom and four levels of 120 mm boxes with inserts above.
+220 mm boxes at the bottom and five levels of 120 mm boxes with inserts above.
 One long bar runs over all three columns front and back, top and bottom; the
 rack stands on 4 swivel castors with total lock, each under an aluminium
 plate at a corner, and has no panels. No profile is drilled or machined: the
 angles under the lowest and above the top boxes hold the uprights to the bars.
 The back is open: every box pulls out to the front and to the back, so the
-rack stands free in the room. Frame 1074 × 435 × 965 mm under a structural
-21 mm birch plywood top plate, 1114 × 483 mm, its top at 986 mm. Every metal
+rack stands free in the room. Frame 1074 × 435 × 1102 mm under a structural
+21 mm birch plywood top plate, 1114 × 483 mm, its top at 1123 mm. Every metal
 part and the castors come from motedis in one order.
 
 **[Open the 3D viewer](https://countzero.github.io/lego_eurobox_rack/)**: turn
@@ -21,14 +21,15 @@ the rack, pull the boxes out, draw it apart, pick the ColorClip colours.
 
 > [!WARNING]
 > Not ready to build. The boxes are measured (roadmap 0004), but the angle
-> joints hold on an estimated tightening torque, and an empty rack can tip
-> when a child hangs on a pulled-out box. The [roadmap](docs/roadmap.md) says
+> joints hold on an estimated tightening torque, an empty rack barely holds
+> when a child hangs on a pulled-out box, and fully loaded the castors carry
+> almost their rated 60 kg. The [roadmap](docs/roadmap.md) says
 > what is planned and how far each step has got.
 
 ## Front view
 
 Heights in mm, not to scale. One bar runs across all three columns at the top
-and at the bottom; the top plate (21 mm, top at 986) is screwed to the top
+and at the bottom; the top plate (21 mm, top at 1123) is screwed to the top
 bars from below and stiffens them. Each box stands on a 40 × 40 × 4 angle, whose
 hanging leg guides the rim of the box below and keeps it from tipping when it
 is pulled out. The castors (75 mm wheels, 100 high, 60 kg each, total
@@ -36,19 +37,22 @@ lock) sit under 8 mm castor plates at the corners.
 
 ```
         |<------------------------------ 1074 frame ------------------------------->|
-  965 - =============================================================================  top bar
-  931 - ||#####             #####||#####             #####||#####             #####||
+ 1102 - =============================================================================  top bar
+ 1068 - ||#####             #####||#####             #####||#####             #####||
         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-        ||  | 120, 1/4        |  ||  | 120, 1/4        |  ||  | 120, 1/4        |  ||   L5
+        ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||   L6
+  935 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
+        ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
+        ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||   L5
   798 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-        ||  | 120, 1/4        |  ||  | 120, 1/4        |  ||  | 120, 1/4        |  ||   L4
+        ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||   L4
   661 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-        ||  | 120, 1/2        |  ||  | 120, 1/2        |  ||  | 120, 1/2        |  ||   L3
+        ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||   L3
   524 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
-        ||  | 120, 1/2        |  ||  | 120, 1/2        |  ||  | 120, 1/2        |  ||   L2
+        ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||  | 120, 1+2        |  ||   L2
   387 - ||##+-----------------+##||##+-----------------+##||##+-----------------+##||
         ||  +-----------------+  ||  +-----------------+  ||  +-----------------+  ||
         ||  | 220             |  ||  | 220             |  ||  | 220             |  ||   L1
